@@ -88,7 +88,6 @@ const knowledge = {
     bio: [
       'Registered nurse (HND Nursing 2022 to 2025, then a top-up BSc in Nursing Science, 2025 to 2026, at Gracious Higher Institute of Excellence, Buea, mentored by the University of Bamenda).',
       'Self-taught software engineer. Builds health technology for low-bandwidth, low-resource settings in Cameroon, often on WhatsApp because that is where people already are.',
-      'Currently studying for an M.Tech in Data Science at the College of Technology (COLTECH), University of Bamenda.',
       'Was District Data Manager and PMTCT Head for Kumba South Health District at the same time (2025 to 2026).',
       'Co-founded Ayodah (blood donor platform, 2020). Ayodah won the Silicon Mountain Challenge in 2022, with 400+ registered donors and 310 donations, 3 partner hospitals and 5+ NGO partners.',
       'Founded LifeDrop, a blood donor network on WhatsApp. LifeDrop placed third at MTN YaMo Pitch Season 4. The LifeDrop website is live; the WhatsApp bot is a working prototype, not a deployed service. Donors are never paid for blood.',

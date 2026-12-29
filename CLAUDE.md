@@ -70,6 +70,10 @@ These come from fanaka.pro and govern every page on this site:
   ```ts title="file.ts". Multi-file examples use `CodeWorkbench.astro`. Shared styles: `src/styles/code-ide.css`.
 - MDX strips two leading spaces from multi-line code inside component props, so `code:` templates in posts carry
   two extra spaces per line. Keep that when adding new CodeWorkbench files.
+- Seasonal looks: `src/lib/season.js` picks a season from the visitor's date and `src/styles/seasons.css` swaps the palette
+  tokens and the strip under the header. Preview with `?season=christmas` (newyear, valentines, easter, nurses, cameroon,
+  halloween, none). Use the tokens, not raw hex, so new work follows the season.
+- Small photos: use `thumb()` from `src/lib/thumb.ts`. `npm run thumbs` makes the 480px copies, and every build runs it.
 - Print: global print rules in `global.css` drop site chrome and force the light theme; `/cv` adds density rules.
 - Comments: giscus (GitHub Discussions, "Announcements" category) in `BlogEngagement.astro`, themed by
   `public/giscus/paper-*.css`. Needs the giscus GitHub App installed on the repo.
@@ -128,4 +132,5 @@ reintroduce the wrong version.
 - CAMIHN and Health Tech for All Foundation are deliberately left off the **public** site. They may appear in the private Admin CV Studio's masterCvData if needed for specific applications.
 - The abortion georegistry demo runs on **entirely synthetic data**. That must stay stated wherever it appears.
 - Role at Kumba South: **District Data Manager AND PMTCT Head** — these are both held simultaneously, not sequential.
+- He is **not** doing a master's (M.Tech, COLTECH) at the moment. Do not list one as current or completed.
 - LifeDrop MTN YaMo result: **third place** (not first, not second).

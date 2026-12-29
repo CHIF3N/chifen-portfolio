@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import '../styles/seasons.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CommandPalette from '../components/CommandPalette.astro';
@@ -7,6 +8,7 @@ import Doodles from '../components/Doodles.astro';
 import Mascot from '../components/Mascot.astro';
 import { site } from '../lib/site';
 import { withBase } from '../lib/url';
+import { pickSeason } from '../lib/season.js';
 
 interface Props {
   title?: string;
@@ -84,10 +86,6 @@ const personSchema = {
     },
   ],
   affiliation: [
-    {
-      '@type': 'EducationalOrganization',
-      name: 'College of Technology (COLTECH), The University of Bamenda',
-    },
     { '@type': 'Organization', name: 'INKWAVE', url: 'https://inkwave-cm.vercel.app/' },
   ],
 };
@@ -125,6 +123,9 @@ const doodleSet = noindex && !title?.includes('Missing')
   : path.startsWith('/blog') ? 'blog'
   : path.startsWith('/about') || path.startsWith('/journey') ? 'about'
   : 'default';
+
+/* Seasonal look, decided before first paint. ?season=<name> previews one. Admin is left alone. */
+const seasonScript = `try{(function(){var pick=${pickSeason.toString()};var q=new URLSearchParams(location.search).get('season');var s=q===null?pick(new Date()):q;if(/^[a-z]+$/.test(s)&&s!=='none')document.documentElement.dataset.season=s;})()}catch(e){}`;
 
 const extra = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 const schemas = noindex ? [] : [personSchema, websiteSchema, ...(profile ? [profileSchema] : []), ...extra];
@@ -203,6 +204,7 @@ const schemas = noindex ? [] : [personSchema, websiteSchema, ...(profile ? [prof
         if (matchMedia('print').matches) { root.dataset.theme = 'light'; root.classList.remove('dark'); }
       })();
     </script>
+    {!noindex && <script is:inline set:html={seasonScript} />}
   </head>
 
   <body class="min-h-screen">
@@ -219,6 +221,7 @@ const schemas = noindex ? [] : [personSchema, websiteSchema, ...(profile ? [prof
       <Header />
     </div>
     <main id="main" class="relative" data-pagefind-body data-pagefind-meta={`title:${title ?? site.displayName}`}>
+      <div class="season-strip" aria-hidden="true"></div>
       {doodleSet && <Doodles set={doodleSet as any} />}
       <slot />
     </main>
@@ -276,7 +279,7 @@ const schemas = noindex ? [] : [personSchema, websiteSchema, ...(profile ? [prof
          (the script path does not exist on GitHub Pages or in dev). Admin is excluded. */
       import.meta.env.PROD && !noindex && (
         <script is:inline>
-          if (/\.vercel\.app$/.test(location.hostname)) {
+          if (/\.vercel\.app$|^chifen\.is-a\.dev$/.test(location.hostname)) {
             window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
             var va = document.createElement('script');
             va.defer = true;
