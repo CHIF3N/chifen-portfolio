@@ -213,11 +213,11 @@ Lead Engineer at CoastClear, and Co-Founder & CEO of INKWAVE.`,
    */
   speakingAndCivic: [
     {
-      role: 'Keynote Speaker',
+      role: 'Speaker',
       event: 'PyCon & UbuCon Cameroon 2026 (Yaoundé)',
       date: 'September 2026',
       topic: 'Building WhatsApp-Based Health Tech Networks in Low-Connectivity Environments',
-      artifacts: 'Delivered live keynote presentation and automated system demonstration.',
+      artifacts: 'Gave a talk and a live demo of LifeDrop.',
     },
     {
       role: 'Speaker',

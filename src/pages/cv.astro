@@ -148,12 +148,12 @@ const concludedExperience = [
 // ── Compact Speaking & Civic Engagements ──────────────────────────────────
 const speakingAndCivic = [
   {
-    role: 'Keynote Speaker',
+    role: 'Speaker',
     event: 'PyCon & UbuCon Cameroon 2026 (Yaoundé)',
     topic: 'Building WhatsApp-Based Health Tech Networks in Low-Connectivity Environments',
     year: 'September 2026',
     domain: 'health-tech',
-    note: 'Delivered live keynote presentation and automated system demonstration.',
+    note: 'Gave a talk and a live demo of LifeDrop.',
   },
   {
     role: 'Speaker',
@@ -161,7 +161,7 @@ const speakingAndCivic = [
     topic: 'Youth & STEM Innovation in Regional Ecosystems',
     year: '2025',
     domain: 'tech',
-    note: 'Keynote on grassroots technical enablement in Cameroon.',
+    note: 'Talk on grassroots technical enablement in Cameroon.',
   },
   {
     role: 'Participant',
@@ -285,18 +285,25 @@ const certifications = [
   <div class="shell py-6 print:hidden">
     <div class="flex flex-wrap items-center justify-between gap-4">
       <p class="body-sm text-zinc-500 dark:text-zinc-400">
-        Full CV · Updated October 2026
+        Full CV · Updated December 2026
       </p>
-      <div class="flex gap-3">
+      <div class="flex flex-wrap gap-3">
+        <a
+          href={withBase('/cv-files/Chifen-Sama-Nduma-CV.pdf')}
+          download="Chifen Sama Nduma - CV.pdf"
+          class="btn btn-accent btn-sm"
+        >
+          Download CV (PDF)
+          <span aria-hidden="true">↓</span>
+        </a>
         <button
           onclick="window.print()"
           class="btn btn-ghost btn-sm"
           type="button"
         >
-          Print / Save PDF
-          <span aria-hidden="true">↓</span>
+          Print this page
         </button>
-        <a href={withBase('/contact')} class="btn btn-accent btn-sm">
+        <a href={withBase('/contact')} class="btn btn-ghost btn-sm">
           Get in touch
           <span aria-hidden="true">&rarr;</span>
         </a>
@@ -312,8 +319,7 @@ const certifications = [
     >
       <span aria-hidden="true">▶</span>
       <span>
-        For interactive slide decks and live architecture demos, visit
-        <span class="underline underline-offset-2">chifen.is-a.dev/talks</span>
+        For my PyCon slides and a video of the LifeDrop bot, visit{' '}<span class="underline underline-offset-2">chifen.is-a.dev/talks</span>
       </span>
       <span aria-hidden="true" class="ml-auto">&rarr;</span>
     </a>
@@ -755,9 +761,13 @@ const certifications = [
           Get in touch
           <span aria-hidden="true">&rarr;</span>
         </a>
-        <button onclick="window.print()" class="btn btn-ghost text-paper border-paper/20 hover:border-paper" type="button">
-          Download PDF
-        </button>
+        <a
+          href={withBase('/cv-files/Chifen-Sama-Nduma-CV.pdf')}
+          download="Chifen Sama Nduma - CV.pdf"
+          class="btn btn-ghost text-paper border-paper/20 hover:border-paper"
+        >
+          Download CV (PDF)
+        </a>
       </div>
     </div>
   </section>
