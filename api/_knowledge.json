@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-16",
+ "generated": "2026-12-29",
  "person": {
   "name": "Chifen Sama Nduma",
   "alsoKnownAs": [
@@ -19,7 +19,6 @@
   "bio": [
    "Registered nurse (HND Nursing 2022 to 2025, then a top-up BSc in Nursing Science, 2025 to 2026, at Gracious Higher Institute of Excellence, Buea, mentored by the University of Bamenda).",
    "Self-taught software engineer. Builds health technology for low-bandwidth, low-resource settings in Cameroon, often on WhatsApp because that is where people already are.",
-   "Currently studying for an M.Tech in Data Science at the College of Technology (COLTECH), University of Bamenda.",
    "Was District Data Manager and PMTCT Head for Kumba South Health District at the same time (2025 to 2026).",
    "Co-founded Ayodah (blood donor platform, 2020). Ayodah won the Silicon Mountain Challenge in 2022, with 400+ registered donors and 310 donations, 3 partner hospitals and 5+ NGO partners.",
    "Founded LifeDrop, a blood donor network on WhatsApp. LifeDrop placed third at MTN YaMo Pitch Season 4. The LifeDrop website is live; the WhatsApp bot is a working prototype, not a deployed service. Donors are never paid for blood.",
@@ -42,7 +41,7 @@
     "Local-first, no data leaves the machine"
    ],
    "note": "Demonstration data only. Every figure in this dashboard is randomly generated and no real patient information was used.",
-   "details": "Problem\r\n\r\nPost-abortion care complications are exactly the kind of health signal that goes uncounted: stigmatised, scattered across facilities, and often recorded nowhere useful.\r\n\r\n Why it matters\r\n\r\nYou cannot ask health facilities to start reporting sensitive data into a system nobody has seen. Without something concrete to look at, an observatory stays a proposal instead of becoming a system anyone can evaluate or push back on.\r\n\r\n My role\r\n\r\nDeveloper. I built the demo alone.\r\n\r\n Stack\r\n\r\nNext.js 14, a Leaflet map for the geographic view, Recharts for the distributions.\r\n\r\n Challenges\r\n\r\nDemonstrating the value of an observatory without collecting a single real, sensitive record first. Building it local-first, with synthetic data, was the way through: nothing transmitted anywhere, so there is nothing sensitive to protect yet, and no institution has to trust the system before it exi…"
+   "details": "Problem\n\nPost-abortion care complications are exactly the kind of health signal that goes uncounted: stigmatised, scattered across facilities, and often recorded nowhere useful.\n\n Why it matters\n\nYou cannot ask health facilities to start reporting sensitive data into a system nobody has seen. Without something concrete to look at, an observatory stays a proposal instead of becoming a system anyone can evaluate or push back on.\n\n My role\n\nDeveloper. I built the demo alone.\n\n Stack\n\nNext.js 14, a Leaflet map for the geographic view, Recharts for the distributions.\n\n Challenges\n\nDemonstrating the value of an observatory without collecting a single real, sensitive record first. Building it local-first, with synthetic data, was the way through: nothing transmitted anywhere, so there is nothing sensitive to protect yet, and no institution has to trust the system before it exists.\n\n Screenshots…"
   },
   {
    "url": "/work/ai-clinical-decision-research",
@@ -87,7 +86,7 @@
     "3 languages: English, French, Pidgin",
     "3 role-based dashboards"
    ],
-   "details": "Problem\r\n\r\nWaste on a beach is not only an environmental story, it is a public health one: standing water, cuts from buried glass, contaminated fishing grounds feeding people who have no alternative. A polluted site had nowhere organised to go, and cleanup crews and NGOs had no shared view of what was happening across an area rather than one beach at a time.\r\n\r\n Why it matters\r\n\r\nI grew up on this coast, so the gap was not abstract. A report that reaches the right crew and gets logged for the NGOs tracking the coastline is the difference between a one-off cleanup and a response an area can actually plan around.\r\n\r\n My role\r\n\r\nDeveloper, built for Ocean Hack 2025 alongside NatGeo and The Nature Conservancy. I built the platform end to end: the three role-based dashboards, the photo analysis pipeline, and the trilingual flow.\r\n\r\n Stack\r\n\r\nReact, with Firebase underneath for authentication,…"
+   "details": "Problem\n\nWaste on a beach is not only an environmental story, it is a public health one: standing water, cuts from buried glass, contaminated fishing grounds feeding people who have no alternative. A polluted site had nowhere organised to go, and cleanup crews and NGOs had no shared view of what was happening across an area rather than one beach at a time.\n\n Why it matters\n\nI grew up on this coast, so the gap was not abstract. A report that reaches the right crew and gets logged for the NGOs tracking the coastline is the difference between a one-off cleanup and a response an area can actually plan around.\n\n My role\n\nDeveloper, built for Ocean Hack 2025 alongside NatGeo and The Nature Conservancy. I built the platform end to end: the three role-based dashboards, the photo analysis pipeline, and the trilingual flow.\n\n Stack\n\nReact, with Firebase underneath for authentication, Firestore, an…"
   },
   {
    "url": "/work/inkwave",
@@ -98,7 +97,7 @@
    "status": "live",
    "liveUrl": "https://inkwave-cm.vercel.app/",
    "metrics": [],
-   "details": "Problem\r\n\r\nNGOs and small businesses need a communications function, someone who can write, build, and maintain their public presence, without hiring a full-time person for it.\r\n\r\n Why it matters\r\n\r\nMost organisations in this position end up with a site nobody can update after the developer leaves, or content that never gets written because nobody owns it. A short, defined engagement fixes both without locking the client into a retainer they cannot justify.\r\n\r\n My role\r\n\r\nFounder. I scope, deliver, and hand off every engagement myself.\r\n\r\n Stack\r\n\r\nVaries by engagement. Web builds typically run on Next.js with a CMS such as Sanity, matching the approach used for Moirai. WhatsApp automation and content work use whatever tools fit the client's existing setup.\r\n\r\n Challenges\r\n\r\nGhostwriting is a specific discipline: matching a client's voice well enough that nobody notices it isn't theirs, …"
+   "details": "Problem\n\nNGOs and small businesses need a communications function, someone who can write, build, and maintain their public presence, without hiring a full-time person for it.\n\n Why it matters\n\nMost organisations in this position end up with a site nobody can update after the developer leaves, or content that never gets written because nobody owns it. A short, defined engagement fixes both without locking the client into a retainer they cannot justify.\n\n My role\n\nFounder. I scope, deliver, and hand off every engagement myself.\n\n Stack\n\nVaries by engagement. Web builds typically run on Next.js with a CMS such as Sanity, matching the approach used for Moirai. WhatsApp automation and content work use whatever tools fit the client's existing setup.\n\n Challenges\n\nGhostwriting is a specific discipline: matching a client's voice well enough that nobody notices it isn't theirs, across clients as …"
   },
   {
    "url": "/work/lifedrop",
@@ -113,7 +112,7 @@
     "Buea pilot target: 1,000 donors, 200 matches",
     "Inherits the Ayodah network: 3 partner hospitals"
    ],
-   "details": "Problem\r\n\r\nWhen a hospital in Cameroon runs out of blood, the search falls on the family. Door to door, call by call, while the clock runs. The blood usually exists. It is somewhere in the same city, walking around in a stranger's veins. Nobody can find it in time.\r\n\r\n Why it matters\r\n\r\nThat reframe is the whole company. Blood is not scarce here. It is unfindable. Scarcity is a tragedy you accept. Findability is a coordination problem, and coordination is something you can build. Every hour spent searching door to door is an hour a ward is waiting on a transfusion it cannot schedule around.\r\n\r\n My role\r\n\r\nFounder and CEO. I built the product and run the WhatsApp side of the operation day to day. The hospital relationships are the ones that carried over from Ayodah, not new ones I had to build from nothing.\r\n\r\n Stack\r\n\r\nHand-written HTML5 and CSS (custom properties, clamp(), grid and flex…"
+   "details": "Problem\n\nWhen a hospital in Cameroon runs out of blood, the search falls on the family. Door to door, call by call, while the clock runs. The blood usually exists. It is somewhere in the same city, walking around in a stranger's veins. Nobody can find it in time.\n\n Why it matters\n\nThat reframe is the whole company. Blood is not scarce here. It is unfindable. Scarcity is a tragedy you accept. Findability is a coordination problem, and coordination is something you can build. Every hour spent searching door to door is an hour a ward is waiting on a transfusion it cannot schedule around.\n\n My role\n\nFounder and CEO. I built the product and run the WhatsApp side of the operation day to day. The hospital relationships are the ones that carried over from Ayodah, not new ones I had to build from nothing.\n\n Stack\n\nHand-written HTML5 and CSS (custom properties, clamp(), grid and flex), with vanill…"
   },
   {
    "url": "/work/lockedin",
@@ -145,12 +144,13 @@
    "role": "Developer, through Inkwave",
    "year": 2026,
    "status": "shipped",
+   "liveUrl": "https://moiraihouse.com",
    "metrics": [
     "9 page types",
     "Client-editable CMS",
     "Runs at zero hosting cost"
    ],
-   "details": "Problem\r\n\r\nThe House of Moirai sells bespoke fashion and runs a fashion school. They needed a shop, a place to explain bespoke commissions, a school enrolment page, and a journal. They also needed to run all of it themselves afterwards.\r\n\r\n Why it matters\r\n\r\nA site that only works while the developer is available is not finished. A small studio does not have a retainer budget for someone to swap a photo or fix a typo, so the site has to survive without me in the loop for the day to day.\r\n\r\n My role\r\n\r\nDeveloper, through Inkwave. I designed and built the site, wrote the content model, and wrote the handover documentation the owner uses to run it alone.\r\n\r\n Stack\r\n\r\nNext.js with Sanity as the CMS.\r\n\r\n Challenges\r\n\r\nNine page types had to share one coherent system: homepage, shop with category filters and grid or list views, collections, bespoke, fashion school, about, journal, individual p…"
+   "details": "Problem\n\nThe House of Moirai sells bespoke fashion and runs a fashion school. They needed a shop, a place to explain bespoke commissions, a school enrolment page, and a journal. They also needed to run all of it themselves afterwards.\n\n Why it matters\n\nA site that only works while the developer is available is not finished. A small studio does not have a retainer budget for someone to swap a photo or fix a typo, so the site has to survive without me in the loop for the day to day.\n\n My role\n\nDeveloper, through Inkwave. I designed and built the site, wrote the content model, and wrote the handover documentation the owner uses to run it alone.\n\n Stack\n\nNext.js with Sanity as the CMS.\n\n Challenges\n\nNine page types had to share one coherent system: homepage, shop with category filters and grid or list views, collections, bespoke, fashion school, about, journal, individual posts, and contact.…"
   },
   {
    "url": "/work/nurse-intern-assistant",
@@ -163,7 +163,7 @@
     "Works fully offline",
     "No backend, no account required"
    ],
-   "details": "Problem\r\n\r\nNurse interns need clinical reference information on the ward, on a phone, on a shift where nobody has time to answer their question. I was that intern. The gap is not knowledge in the abstract, it is knowledge at 3am, holding a drug you have not given before, when the person who could confirm the dose is in theatre.\r\n\r\n Why it matters\r\n\r\nA wrong or delayed dose decision at that moment is a patient safety issue, not an inconvenience. Interns need an answer they can trust immediately, not a search that depends on hospital wifi holding up.\r\n\r\n My role\r\n\r\nDeveloper. I am building it alone, drawing on what was hardest during my own internship.\r\n\r\n Stack\r\n\r\nFlutter, Android first.\r\n\r\n Challenges\r\n\r\nHospital wifi in this region is not something you build a clinical tool on top of. A drug reference that needs a connection is a drug reference that fails exactly when the ward is busies…"
+   "details": "Problem\n\nNurse interns need clinical reference information on the ward, on a phone, on a shift where nobody has time to answer their question. I was that intern. The gap is not knowledge in the abstract, it is knowledge at 3am, holding a drug you have not given before, when the person who could confirm the dose is in theatre.\n\n Why it matters\n\nA wrong or delayed dose decision at that moment is a patient safety issue, not an inconvenience. Interns need an answer they can trust immediately, not a search that depends on hospital wifi holding up.\n\n My role\n\nDeveloper. I am building it alone, drawing on what was hardest during my own internship.\n\n Stack\n\nFlutter, Android first.\n\n Challenges\n\nHospital wifi in this region is not something you build a clinical tool on top of. A drug reference that needs a connection is a drug reference that fails exactly when the ward is busiest and the network …"
   },
   {
    "url": "/work/viac-chatbots",
@@ -178,7 +178,7 @@
     "8.3% feedback rate",
     "~57 new users per month, all organic"
    ],
-   "details": "Problem\r\n\r\nMenstrual health and abortion information are two subjects people are least likely to walk into a clinic and ask about out loud.\r\n\r\n Why it matters\r\n\r\nIf the questions people are least likely to ask in person go unanswered, they either go to an unreliable source or go unanswered entirely. A channel people already use privately, WhatsApp, removes the barrier of asking a person face to face.\r\n\r\n My role\r\n\r\nHealth tech volunteer, Vision in Action Cameroon. I built both bots.\r\n\r\n Stack\r\n\r\nManyChat over WhatsApp Business.\r\n\r\n Challenges\r\n\r\nA pattern kept repeating: people tried to get clinical advice out of it, diagnoses, interpretations of blood work, personal medical guidance. The bot had to correctly flag these as beyond its scope and redirect, rather than attempt an answer it had no business giving.\r\n\r\n Screenshots\r\n\r\nNot shown. These bots belong to Vision in Action Cameroon, s…"
+   "details": "Problem\n\nMenstrual health and abortion information are two subjects people are least likely to walk into a clinic and ask about out loud.\n\n Why it matters\n\nIf the questions people are least likely to ask in person go unanswered, they either go to an unreliable source or go unanswered entirely. A channel people already use privately, WhatsApp, removes the barrier of asking a person face to face.\n\n My role\n\nHealth tech volunteer, Vision in Action Cameroon. I built both bots.\n\n Stack\n\nManyChat over WhatsApp Business.\n\n Challenges\n\nA pattern kept repeating: people tried to get clinical advice out of it, diagnoses, interpretations of blood work, personal medical guidance. The bot had to correctly flag these as beyond its scope and redirect, rather than attempt an answer it had no business giving.\n\n Screenshots\n\nNot shown. These bots belong to Vision in Action Cameroon, so there is no public l…"
   }
  ],
  "research": [
@@ -191,7 +191,7 @@
    "supervisor": "Mr Boris Eko",
    "year": 2026,
    "summary": "A 387-respondent study finding that health workers in Buea are not resistant to AI. They are under-trained and under-equipped, and they know it.",
-   "details": "Why this study\r\n\r\nThe global conversation asks whether health workers will accept AI. In this region that question was being answered by assumption rather than measurement, and mostly by people who had never worked a shift here.\r\n\r\nNobody had a profession-by-profession baseline for a Cameroonian regional referral hospital. Without one, any AI rollout is guesswork, and the failure gets blamed on staff resistance afterwards.\r\n\r\n Design\r\n\r\nA descriptive cross-sectional study at Buea Regional Hospital, covering six professional cadres: nurses, medical doctors, midwives, pharmacists, laboratory scientists, and other allied staff.\r\n\r\n419 self-administered questionnaires were distributed. 387 returned complete with valid consent, a response rate of 92.4%, comfortably above the 377 minimum required by the sample size calculation. Ethical clearance came from the Institutional Review Board of Gracious Higher Institute of Excellence. Analysis ran in SPSS with significance set at p < 0.05.\r\n\r\nRespondents were young, mean age 33.4 years, and the sample was 59.2% women and 55.3% nurses, which matches the staffing profile of a regional referral hospital. That matters for reading the results: the workforce that will actually meet AI at the bedside here is a young nursing one, and readiness has to be judged on their terms.\r\n\r\n The instrument\r\n\r\nI built the KAP questionnaire rather than adapting an existing one, because existing tools ask about AI in computer science vocabulary. That measures whether a respondent recognises jargon, not whether they understand what the technology does in a ward.\r\n\r\nThe knowledge section tested twelve concrete, awareness-level statements. The difference is not cosmetic. Studies that rely on self-rating produce results like 60% of students rating themselves…"
+   "details": "Why this study\n\nThe global conversation asks whether health workers will accept AI. In this region that question was being answered by assumption rather than measurement, and mostly by people who had never worked a shift here.\n\nNobody had a profession-by-profession baseline for a Cameroonian regional referral hospital. Without one, any AI rollout is guesswork, and the failure gets blamed on staff resistance afterwards.\n\n Design\n\nA descriptive cross-sectional study at Buea Regional Hospital, covering six professional cadres: nurses, medical doctors, midwives, pharmacists, laboratory scientists, and other allied staff.\n\n419 self-administered questionnaires were distributed. 387 returned complete with valid consent, a response rate of 92.4%, comfortably above the 377 minimum required by the sample size calculation. Ethical clearance came from the Institutional Review Board of Gracious Higher Institute of Excellence. Analysis ran in SPSS with significance set at p < 0.05.\n\nRespondents were young, mean age 33.4 years, and the sample was 59.2% women and 55.3% nurses, which matches the staffing profile of a regional referral hospital. That matters for reading the results: the workforce that will actually meet AI at the bedside here is a young nursing one, and readiness has to be judged on their terms.\n\n The instrument\n\nI built the KAP questionnaire rather than adapting an existing one, because existing tools ask about AI in computer science vocabulary. That measures whether a respondent recognises jargon, not whether they understand what the technology does in a ward.\n\nThe knowledge section tested twelve concrete, awareness-level statements. The difference is not cosmetic. Studies that rely on self-rating produce results like 60% of students rating themselves high while 92% sc…"
   }
  ],
  "posts": [
@@ -201,8 +201,8 @@
    "description": "How we map fast WhatsApp triage replies from rural health clinics into compliant FHIR Observation and Patient JSON resources without dropping clinical payload integrity on edge networks."
   },
   {
-   "url": "/blog/cleaning-noisy-hospital-registry-data-coltech",
-   "title": "Wrangling 14,000 Handwritten Ward Records: Lessons in Clinical Data Cleaning at COLTECH",
+   "url": "/blog/cleaning-noisy-hospital-registry-data",
+   "title": "Wrangling 14,000 Handwritten Ward Records: Lessons in Clinical Data Cleaning",
    "description": "Real medical data in Cameroon does not arrive in tidy Parquet files. It arrives as smudged paper ledger transcriptions with 19 different spellings of 'Typhoid'. How we built an automated fuzzy normalization pipeline."
   },
   {

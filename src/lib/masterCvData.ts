@@ -14,7 +14,7 @@
 export const masterCvData = {
   identity: {
     name: 'Chifen Sama Nduma',
-    headline: 'Self-Trained Software Engineer (Open Source & Automations) · Health Technology Innovator · M.Tech Data Science (COLTECH UBa)',
+    headline: 'Self-Trained Software Engineer (Open Source & Automations) · Health Technology Innovator · Registered Nurse (BSc)',
     location: 'Buea / Yaoundé, Cameroon',
     email: 'chifensama0@gmail.com',
     whatsapp: '+237 672 835 132',
@@ -24,7 +24,7 @@ export const masterCvData = {
     inkwave: 'https://inkwave-cm.vercel.app/',
   },
 
-  summary: `Registered nurse (HND + BSc) and self-trained software engineer currently pursuing an M.Tech in Data Science at the College of Technology (COLTECH), The University of Bamenda. Specializes in open-source technologies, workflow automations, and resilient low-bandwidth health platforms. Built systems impacting 5,000+ lives with an accumulated reach of 8,500+ people across 4 countries with zero margin for error. Software engineering is entirely self-taught through hands-on system building and open-source grit; clinical intuition forged at the hospital bedside. Lead Architect of LifeDrop, Lead Engineer at CoastClear, and Co-Founder & CEO of INKWAVE.`,
+  summary: `Registered nurse (HND + BSc) and self-trained software engineer. Specializes in open-source technologies, workflow automations, and resilient low-bandwidth health platforms. Built systems impacting 5,000+ lives with an accumulated reach of 8,500+ people across 4 countries with zero margin for error. Software engineering is entirely self-taught through hands-on system building and open-source grit; clinical intuition forged at the hospital bedside. Lead Architect of LifeDrop, Lead Engineer at CoastClear, and Co-Founder & CEO of INKWAVE.`,
 
   softwareTraining: {
     type: 'Self-Trained / Autodidactic Engineer (Open Source & Automations)',
@@ -283,15 +283,6 @@ export const masterCvData = {
   },
 
   education: [
-    {
-      degree: 'M.Tech in Data Science (Computer Engineering)',
-      institution: 'College of Technology (COLTECH), The University of Bamenda (UBa)',
-      period: '2026 – Present',
-      highlights: [
-        'Advanced computational modeling, machine learning for low-resource healthcare ecosystems, and distributed data systems',
-        'Bridging clinical nursing informatics with predictive biomedical algorithms and regional epidemiological surveillance',
-      ],
-    },
     {
       degree: 'BSc Nursing (Top-up)',
       institution: 'Gracious Higher Institute of Excellence (mentored by University of Bamenda)',

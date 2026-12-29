@@ -23,14 +23,14 @@ export interface StoryChapter {
 }
 
 export const professionalBio = {
-  summary: `Chifen Sama Nduma ("The Nurse Who Codes") is a self-trained software engineer, registered nurse, and health technology researcher currently pursuing an M.Tech in Data Science at the College of Technology (COLTECH), The University of Bamenda. Working at the convergence of clinical practice, autodidactic software architecture, and artificial intelligence, he designs resilient digital health platforms engineered specifically for resource-constrained environments.`,
+  summary: `Chifen Sama Nduma ("The Nurse Who Codes") is a self-trained software engineer, registered nurse, and health technology researcher. Working at the convergence of clinical practice, autodidactic software architecture, and artificial intelligence, he designs resilient digital health platforms engineered specifically for resource-constrained environments.`,
   paragraphs: [
-    `Chifen Sama Nduma holds a Bachelor of Science in Nursing Science from Gracious Higher Institute of Excellence (mentored by the University of Bamenda) and is currently enrolled in the Master of Technology (M.Tech) in Data Science program at the College of Technology (COLTECH), The University of Bamenda. His undergraduate thesis investigated "Knowledge, Attitude, and Factors Influencing the Implementation of Artificial Intelligence in Clinical Decision-Making Among Health Professionals at Buea Regional Hospital," conducting an empirical 387-respondent cross-sectional study (92.4% response rate) that established foundational readiness metrics for clinical AI in Cameroon.`,
+    `Chifen Sama Nduma holds a Bachelor of Science in Nursing Science from Gracious Higher Institute of Excellence (mentored by the University of Bamenda). His undergraduate thesis investigated "Knowledge, Attitude, and Factors Influencing the Implementation of Artificial Intelligence in Clinical Decision-Making Among Health Professionals at Buea Regional Hospital," conducting an empirical 387-respondent cross-sectional study (92.4% response rate) that established foundational readiness metrics for clinical AI in Cameroon.`,
     `A 100% self-trained software engineer, Chifen taught himself systems programming, distributed backends, and low-bandwidth mobile protocols through real-world trial and open-source grit alongside demanding clinical nursing shifts. Following his tenure as District Data Manager and PMTCT Departmental Head for Kumba South District Health Service—where he automated DHIS2 local-to-cloud facility synchronization pipelines and elevated reporting completeness above 95%—he architects LifeDrop, an asynchronous emergency blood dispatch network leveraging the WhatsApp Cloud API to achieve zero-install donor triage.`,
     `In parallel, he serves as Lead Engineer for CoastClear, building offline-first spatial logging and localized computer-vision dashboards for coastal conservation, and Co-Founder & CEO of INKWAVE, a digital storytelling and developer advocacy agency advancing technical communication across Central and West Africa. Chifen's work demonstrates that technology in emerging markets must be designed not for idealized lab conditions, but for the ward, the power cut, and the 2G connection.`,
   ],
   focusAreas: [
-    { title: 'Data Science & Applied AI (COLTECH)', desc: 'M.Tech Data Science at COLTECH UBa, clinical decision support algorithms, maternal risk stratification, and biostatistics.' },
+    { title: 'Data Science & Applied AI', desc: 'Clinical decision support algorithms, maternal risk stratification, and biostatistics.' },
     { title: 'Self-Taught Software Engineering', desc: 'Autodidactic systems builder: WhatsApp Cloud API webhooks, distributed queues, offline-first SQLite sync, and low-bandwidth architectures.' },
     { title: 'Clinical Nursing & Informatics', desc: 'BSc Nursing Science, frontline ward triage, PMTCT cohort automation, and electronic health registry audits.' },
     { title: 'Community & Technical Advocacy', desc: 'INKWAVE ecosystem building, grassroots developer workshops, and open-source documentation mentorship.' },
@@ -280,7 +280,7 @@ export const storyChapters: StoryChapter[] = [
     number: '13',
     year: '2025 – Present & Beyond',
     title: 'Active Ventures & What Comes Next',
-    headline: 'LifeDrop on WhatsApp, CoastClear conservation logistics, INKWAVE storytelling, and postgraduate studies.',
+    headline: 'LifeDrop on WhatsApp, CoastClear conservation logistics, and INKWAVE storytelling.',
     era: 'active',
     paragraphs: [
       `Today, my engineering is channeled into three synergistic ventures:`,
@@ -297,23 +297,21 @@ export const storyChapters: StoryChapter[] = [
     relatedLabel: 'Explore LifeDrop',
   },
   {
-    id: 'postgraduate-data-science-coltech',
+    id: 'self-taught-developer',
     number: '14',
     year: '2026 – Present',
-    title: 'The Postgraduate Frontier: M.Tech in Data Science & The Self-Taught Dev Edge',
-    headline: 'Commencing Master of Technology in Data Science at COLTECH, University of Bamenda, while championing the autodidactic engineer.',
+    title: 'The Self-Taught Dev Edge',
+    headline: 'No computer science degree. Just real problems, open documentation and the hours between shifts.',
     era: 'active',
     paragraphs: [
-      `In 2026, I officially commenced my Master of Technology (M.Tech) in Data Science at the College of Technology (COLTECH), The University of Bamenda (UBa), Bambili. Transitioning from frontline clinical nursing into postgraduate computer engineering data science represents the deliberate culmination of everything I have worked toward: uniting empirical healthcare datasets with advanced machine learning architectures, statistical computing, and predictive epidemiology.`,
-      `Crucially, my software engineering background is 100% self-trained. I did not sit in undergraduate computer science lectures to learn how to write code. I taught myself how to build software by reverse-engineering protocols, reading technical RFCs, contributing to open-source codebases, debugging Redis queues through power outages, and writing code in the quiet hours between hospital night shifts.`,
-      `Being an autodidactic developer gave me an invaluable edge: I learned technology to solve immediate, life-or-death human constraints rather than to pass written examinations. Combining this self-taught engineering grit with formal nursing clinical credentials and rigorous postgraduate data science training at COLTECH defines the next chapter of "The Nurse Who Codes."`,
+      `My software engineering background is 100% self-trained. I did not sit in undergraduate computer science lectures to learn how to write code. I taught myself how to build software by reverse-engineering protocols, reading technical RFCs, contributing to open-source codebases, debugging Redis queues through power outages, and writing code in the quiet hours between hospital night shifts.`,
+      `Being an autodidactic developer gave me an invaluable edge: I learned technology to solve immediate, life-or-death human constraints rather than to pass written examinations. Putting that next to a nursing degree is what "The Nurse Who Codes" means in practice.`,
     ],
-    pullQuote: 'I taught myself software engineering to solve bedside clinical emergencies. Formal postgraduate data science now equips me to scale those solutions across Africa.',
-    whatIBuilt: 'Predictive health algorithms, clinical AI evaluation frameworks, and scalable machine learning pipelines at COLTECH UBa.',
-    whatILearned: 'Self-directed engineering disciplines your problem-solving instinct; postgraduate data science equips you with the statistical rigor to prove it at scale.',
-    metric: 'M.Tech Data Science Candidate · 100% Self-Trained Software Engineer',
+    pullQuote: 'I taught myself software engineering to solve bedside clinical emergencies.',
+    whatILearned: 'Self-directed engineering disciplines your problem-solving instinct. You learn what a problem needs, then go and find it.',
+    metric: '100% Self-Trained Software Engineer',
     status: 'ONGOING',
     relatedUrl: '/cv',
-    relatedLabel: 'View Academic & Career CV',
+    relatedLabel: 'View my CV',
   },
 ];

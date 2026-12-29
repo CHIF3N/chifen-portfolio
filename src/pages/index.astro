@@ -7,6 +7,7 @@ import StatusStamp from '../components/StatusStamp.astro';
 import Doodle from '../components/Doodle.astro';
 import { site } from '../lib/site';
 import { withBase } from '../lib/url';
+import { thumb } from '../lib/thumb';
 import { storyChapters } from '../data/storyData';
 import portrait from '../assets/photos/chifen-portrait.jpg';
 import outdoor from '../assets/photos/chifen-outdoor-1.jpg';
@@ -122,7 +123,7 @@ const milestones = [
   { year: '2026', text: 'BSc Nursing. Defended a 387-respondent AI study.' },
   { year: '2026', text: 'LifeDrop placed 3rd at MTN YaMo Pitch Season 4.' },
   { year: '2026', text: 'Spoke at PyCon & UbuCon Cameroon.' },
-  { year: 'now', text: 'M.Tech Data Science, COLTECH (University of Bamenda).' },
+  { year: 'now', text: 'Building LifeDrop, a blood donor network on WhatsApp.' },
 ];
 
 /* Side quests pulled from the journey chapters, not invented here. */
@@ -193,7 +194,7 @@ const questTones = ['sticky-note--paper', 'sticky-note--orange', 'sticky-note--l
         <div class="hero-notes">
           <div class="sticky-note note-a enter-drop" style="--r:-4deg;--d:1.05s" data-drag>
             <p class="eyebrow !text-[#191919]/60">currently</p>
-            <p class="hand mt-1 text-[1.45rem]">M.Tech Data Science at COLTECH, University of Bamenda</p>
+            <p class="hand mt-1 text-[1.45rem]">Building LifeDrop, blood donors on WhatsApp</p>
           </div>
           <div class="sticky-note sticky-note--lavender note-b enter-drop" style="--r:3deg;--d:1.2s" data-drag>
             <p class="eyebrow !text-[#191919]/60">research note</p>
@@ -427,7 +428,7 @@ const questTones = ['sticky-note--paper', 'sticky-note--orange', 'sticky-note--l
               <li data-reveal style={`--reveal-delay:${i * 70}ms`}>
                 <a href={withBase('/archive')} class="snap" style={`--r:${c.r}deg`}>
                   <span class="tape" style="top:-0.55rem;left:30%;width:3.5rem;height:1.1rem" aria-hidden="true" />
-                  <img src={withBase(c.src)} alt={c.alt} width={c.w} height={c.h} loading="lazy" decoding="async" />
+                  <img src={withBase(thumb(c.src))} alt={c.alt} width={c.w} height={c.h} loading="lazy" decoding="async" />
                   <span class="hand snap-note">{c.note}</span>
                 </a>
               </li>
@@ -637,7 +638,7 @@ const questTones = ['sticky-note--paper', 'sticky-note--orange', 'sticky-note--l
   /* On a wide screen the notes leave the stack and get stuck around the photo. */
   @media (min-width: 1024px) {
     .hero-board {
-      min-height: 34rem;
+      min-height: 40rem;
     }
     .hero-photo {
       position: absolute;
@@ -651,21 +652,21 @@ const questTones = ['sticky-note--paper', 'sticky-note--orange', 'sticky-note--l
     }
     .hero-notes .sticky-note {
       position: absolute;
-      width: 13.5rem;
+      width: 12rem;
       max-width: none;
       z-index: 4;
     }
     .note-a {
-      top: 19rem;
-      left: -1rem;
+      top: 21.5rem;
+      left: -4rem;
     }
     .note-b {
-      top: 24.5rem;
-      right: -1.5rem;
+      top: 22.5rem;
+      right: -1.75rem;
     }
     .note-c {
-      top: -0.5rem;
-      left: 0;
+      top: 33rem;
+      left: 1rem;
     }
     .start-here {
       display: flex;

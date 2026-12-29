@@ -1,8 +1,8 @@
 ---
-title: "Wrangling 14,000 Handwritten Ward Records: Lessons in Clinical Data Cleaning at COLTECH"
+title: "Wrangling 14,000 Handwritten Ward Records: Lessons in Clinical Data Cleaning"
 description: "Real medical data in Cameroon does not arrive in tidy Parquet files. It arrives as smudged paper ledger transcriptions with 19 different spellings of 'Typhoid'. How we built an automated fuzzy normalization pipeline."
 pubDate: 2025-08-05T09:00:00.000Z
-tags: ["data-science", "coltech", "python", "nlp", "health-informatics"]
+tags: ["data-science", "python", "nlp", "health-informatics"]
 draft: false
 ---
 
@@ -10,7 +10,7 @@ import CodeWorkbench from '../../components/blog/CodeWorkbench.astro';
 
 When data science textbooks teach exploratory data analysis (EDA), they start with clean datasets like MNIST, Titanic, or Kaggle CSVs where missing values are conveniently tagged as `NaN`.
 
-When you walk into a clinical records archive at a district hospital in Cameroon to conduct epidemiological research for an **M.Tech in Data Science at COLTECH (University of Bamenda)**, you are handed stacks of mold-scented hardcover ledgers.
+When you walk into a clinical records archive at a district hospital in Cameroon, you are handed stacks of mold-scented hardcover ledgers.
 
 Junior nurses and data entry clerks have manually transcribed 14,000 patient admission rows across 36 months under erratic desk lamps and power outages.
 
@@ -44,7 +44,7 @@ Raw Ward Entry ──> 1. Bilingual Text Sanitization ──> 2. Phonetic Metaph
 Explore the complete multi-file normalization suite below. Click folders in the explorer sidebar to inspect normalizers, date parsers, clinical schema definitions, and validation test reports. You can scroll through the code, copy snippets, and download individual files:
 
 <CodeWorkbench
-  project="coltech-data-pipeline"
+  project="ward-data-pipeline"
   files={[
     {
       name: "pipeline/cleaning/normalizer.py",
@@ -52,7 +52,6 @@ Explore the complete multi-file normalization suite below. Click folders in the 
       code: `"""
   pipeline/cleaning/normalizer.py
   Bilingual phonetic and string distance normalizer for noisy clinical ward records.
-  Developed for COLTECH University of Bamenda clinical data science studies.
   """
 
   import re

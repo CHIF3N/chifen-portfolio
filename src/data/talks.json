@@ -6,7 +6,7 @@
     "location": "Yaoundé, Cameroon",
     "date": "September 2026",
     "abstract": "Delivered live keynote presentation and automated system demonstration of LifeDrop's architecture: asynchronous WhatsApp Cloud API webhooks, idempotent request queues for unreliable 2G connections, and zero-downtime health data alerting. Covers blood donor matching heuristics, MTN MoMo payment integration, and English/French bilingual conversational flows — all built to survive connectivity degradation.",
-    "embedUrl": "https://docs.google.com/presentation/d/e/2PACX-1vT1dZ-6OHnCv6OpI0eVEdm9Ug4SLHzsHqLBMvdT7fXUh8A/embed?start=false&loop=false&delayms=3000",
+    "embedUrl": "https://docs.google.com/presentation/d/1dZ-6OHnCv6OpI0eVEdm9Ug4SLHzsHqLBMvdT7fXUh8A/embed?start=false&loop=false&delayms=3000",
     "deckUrl": "https://docs.google.com/presentation/d/1dZ-6OHnCv6OpI0eVEdm9Ug4SLHzsHqLBMvdT7fXUh8A/edit?usp=sharing",
     "videoUrl": "",
     "tags": ["Python", "WhatsApp Cloud API", "Docker", "Healthcare Data Systems", "PyCon 2026"]

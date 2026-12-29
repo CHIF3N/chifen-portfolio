@@ -5,9 +5,7 @@ role: Developer, through Inkwave
 tags: ['web', 'client work', 'e-commerce']
 status: shipped
 year: 2026
-# liveUrl removed 2026-07-31: https://moirai-official.vercel.app returns
-# DEPLOYMENT_NOT_FOUND from Vercel, so the deployment is gone rather than down.
-# Restore this line once the site is redeployed.
+liveUrl: https://moiraihouse.com
 featured: false
 order: 6
 metrics: ['9 page types', 'Client-editable CMS', 'Runs at zero hosting cost']
@@ -35,7 +33,7 @@ Nine page types had to share one coherent system: homepage, shop with category f
 
 ## Screenshots
 
-No gallery here. It is live and free to click through: [moirai-official.vercel.app](https://moirai-official.vercel.app).
+No gallery here. It is live and free to click through: [moiraihouse.com](https://moiraihouse.com).
 
 ## Architecture
 
