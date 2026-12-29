@@ -100,8 +100,8 @@ const demos = [
           ))}
         </div>
 
-        <!-- Embedded Slides -->
-        <div class="mt-8 w-full">
+        <!-- Embedded Slides (only when there is a deck to show) -->
+        {talk.slides.embedUrl && <div class="mt-8 w-full">
           <div
             class="relative w-full overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-2xl bg-paper-dim"
             style="aspect-ratio: 16/9;"
@@ -116,10 +116,10 @@ const demos = [
               loading="lazy"
             ></iframe>
           </div>
-        </div>
+        </div>}
 
         <!-- Actions -->
-        <div class="mt-6 flex flex-wrap gap-3">
+        {talk.slides.directUrl && <div class="mt-6 flex flex-wrap gap-3">
           <a
             href={talk.slides.directUrl}
             target="_blank"
@@ -128,7 +128,7 @@ const demos = [
           >
             Open in Google Slides <span aria-hidden="true">&rarr;</span>
           </a>
-        </div>
+        </div>}
       </div>
     </article>
   ))}

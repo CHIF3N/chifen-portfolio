@@ -151,16 +151,6 @@ export const impactMetrics: ImpactMetric[] = [
     status: 'verified',
   },
   {
-    id: 'masters-datascience',
-    value: '2026',
-    suffix: '',
-    label: 'M.Tech Data Science',
-    context: 'Master of Technology in Data Science (Computer Engineering) at College of Technology (COLTECH), The University of Bamenda',
-    category: 'research',
-    status: 'verified',
-    verifiedSource: 'College of Technology (COLTECH), The University of Bamenda',
-  },
-  {
     id: 'self-trained-dev',
     value: '100',
     suffix: '%',
