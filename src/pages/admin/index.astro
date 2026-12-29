@@ -1100,7 +1100,7 @@ const encodedInitialData = Buffer.from(JSON.stringify(initialMasterData)).toStri
       <section id="tab-talks" class="admin-tab-pane hidden space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h2 class="text-lg font-bold text-white">Keynotes, Talks & Architecture Demos</h2>
+            <h2 class="text-lg font-bold text-white">Talks & Architecture Demos</h2>
             <p class="text-xs text-zinc-400">Manage conference presentations, live demos, and slide links.</p>
           </div>
           <button id="btn-add-talk" type="button" class="btn btn-sm btn-accent inline-flex items-center gap-1.5">
@@ -2658,7 +2658,7 @@ const encodedInitialData = Buffer.from(JSON.stringify(initialMasterData)).toStri
         const html = `
           <div class="space-y-4">
             <div>
-              <label class="admin-label">Talk / Keynote Title</label>
+              <label class="admin-label">Talk Title</label>
               <input type="text" id="m-talk-title" value="${escapeHtml(item.title || '')}" class="admin-input" required />
             </div>
             <div class="grid gap-4 sm:grid-cols-2">

@@ -133,4 +133,5 @@ reintroduce the wrong version.
 - The abortion georegistry demo runs on **entirely synthetic data**. That must stay stated wherever it appears.
 - Role at Kumba South: **District Data Manager AND PMTCT Head** — these are both held simultaneously, not sequential.
 - He is **not** doing a master's (M.Tech, COLTECH) at the moment. Do not list one as current or completed.
+- At PyCon & UbuCon Cameroon 2026 he was a **speaker**, not a keynote speaker. Never write "keynote".
 - LifeDrop MTN YaMo result: **third place** (not first, not second).
