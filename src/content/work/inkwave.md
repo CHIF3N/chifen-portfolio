@@ -32,7 +32,7 @@ Ghostwriting is a specific discipline: matching a client's voice well enough tha
 
 ## Screenshots
 
-No gallery here. [Tech Chantier's blog](https://techchantier.com/blog) and [Moirai](https://moirai-official.vercel.app) are both visible, live output from this work.
+No gallery here. [Tech Chantier's blog](https://techchantier.com/blog) and [Moirai](https://moiraihouse.com) are both visible, live output from this work.
 
 ## Architecture
 

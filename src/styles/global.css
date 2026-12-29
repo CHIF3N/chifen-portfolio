@@ -1574,3 +1574,18 @@
     font-family: var(--font-sans) !important;
   }
 }
+
+/* Phones: show content straight away instead of waiting on the entrance
+   animation, and skip the full-screen blended grain, which is slow to paint. */
+@media (max-width: 640px) {
+  html.js .enter,
+  html.js .enter-drop,
+  html.js .wordmark .wm-l,
+  html.js .wordmark .wm-three,
+  html.js .wordmark .wm-three-glyph {
+    animation: none !important;
+  }
+  body::before {
+    display: none;
+  }
+}

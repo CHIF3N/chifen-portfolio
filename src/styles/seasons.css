@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Seasonal looks. src/lib/season.js puts data-season on <html> from the
+   visitor's date, and these rules swap the palette tokens from global.css.
+   Lime, orange and lavender sit behind dark text, cobalt sits behind white
+   text and accent is used as text, so keep that contrast when editing.
+   Screen only: printed pages always use the everyday theme.
+   ========================================================================== */
+@media screen {
+  .season-strip {
+    display: none;
+    position: absolute;
+    inset: 0 0 auto;
+    height: 28px;
+    z-index: 5;
+    pointer-events: none;
+    background: var(--season-strip) repeat-x top center / 160px 28px;
+  }
+  :root[data-season] .season-strip {
+    display: block;
+  }
+  :root[data-season] .sticky-note--orange {
+    --note: var(--orange);
+  }
+
+  /* 1 to 30 December */
+  :root[data-season='christmas'] {
+    --lime: #ffd35c;
+    --cobalt: #17663f;
+    --orange: #ff8a80;
+    --lavender: #bfe5cb;
+    --accent: #b3202a !important; /* beats the per-page inline accent */
+    --paper: #f6f1e6;
+    --paper-dim: #ece5d5;
+    --sheet: #fffdf7;
+    --line: #dcd3c0;
+    --season-strip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28'%3E%3Cpath d='M0 5Q40 20 80 5T160 5' stroke='%2317663f' stroke-width='2' fill='none'/%3E%3Cg%3E%3Cellipse cx='22' cy='18' rx='5' ry='7' fill='%23d6303a'/%3E%3Cellipse cx='60' cy='17' rx='5' ry='7' fill='%23ffd35c'/%3E%3Cellipse cx='102' cy='8' rx='5' ry='7' fill='%232f9e63'/%3E%3Cellipse cx='140' cy='8' rx='5' ry='7' fill='%235b8def'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  :root[data-season='christmas'][data-theme='dark'] {
+    --paper: #121a15;
+    --paper-dim: #1a241d;
+    --sheet: #1d2821;
+    --line: #33423a;
+  }
+
+  /* 31 December to 5 January */
+  :root[data-season='newyear'] {
+    --lime: #ffdf6b;
+    --cobalt: #3b3fb8;
+    --orange: #ffb35c;
+    --lavender: #cfd3ff;
+    --accent: #4a3fb0 !important; /* beats the per-page inline accent */
+    --paper: #f4f1ea;
+    --paper-dim: #e9e5dc;
+    --sheet: #fffdf8;
+    --line: #d9d4c8;
+    --season-strip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28'%3E%3Cg fill='%23e0a800'%3E%3Cpath d='M20 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z'/%3E%3Cpath d='M100 8l2 5 5 2-5 2-2 5-2-5-5-2 5-2z'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='48' cy='9' r='3' fill='%236a6ff0'/%3E%3Ccircle cx='76' cy='19' r='3' fill='%23ff8f6b'/%3E%3Ccircle cx='130' cy='7' r='3' fill='%236a6ff0'/%3E%3Cpath d='M144 20l8-6' stroke='%23ff8f6b' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  :root[data-season='newyear'][data-theme='dark'] {
+    --paper: #12131f;
+    --paper-dim: #1a1c2b;
+    --sheet: #1e2031;
+    --line: #363a52;
+  }
+
+  /* 1 to 14 February */
+  :root[data-season='valentines'] {
+    --lime: #ffb3c7;
+    --cobalt: #b3194e;
+    --orange: #ff9d94;
+    --lavender: #f6ccf0;
+    --accent: #b3194e !important; /* beats the per-page inline accent */
+    --paper: #fbf0f0;
+    --paper-dim: #f4e3e6;
+    --sheet: #fffafa;
+    --line: #e8d0d5;
+    --season-strip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28'%3E%3Cpath d='M0 4Q40 16 80 4T160 4' stroke='%23c98a9b' stroke-width='1.5' fill='none'/%3E%3Cg fill='%23d92b63'%3E%3Cpath d='M40 24c-9-6-9-14-4-14 2 0 4 2 4 3 0-1 2-3 4-3 5 0 5 8-4 14z'/%3E%3C/g%3E%3Cpath d='M120 17c-9-6-9-14-4-14 2 0 4 2 4 3 0-1 2-3 4-3 5 0 5 8-4 14z' fill='%23ff8fab'/%3E%3C/svg%3E");
+  }
+  :root[data-season='valentines'][data-theme='dark'] {
+    --paper: #1d1216;
+    --paper-dim: #281a1f;
+    --sheet: #2c1d23;
+    --line: #4a333c;
+  }
+
+  /* Good Friday to Easter Monday */
+  :root[data-season='easter'] {
+    --lime: #ffe88a;
+    --cobalt: #5b4fc4;
+    --orange: #ffb8a0;
+    --lavender: #d8ccff;
+    --accent: #6a44cc !important; /* beats the per-page inline accent */
+    --paper: #f5f4e6;
+    --paper-dim: #ebead7;
+    --sheet: #fffff8;
+    --line: #dad8c0;
+    --season-strip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28'%3E%3Cg%3E%3Cellipse cx='20' cy='14' rx='7' ry='9' fill='%23b9a6ff'/%3E%3Cpath d='M13 14h14' stroke='%23fff' stroke-width='2'/%3E%3Cellipse cx='60' cy='14' rx='7' ry='9' fill='%23ffd84d'/%3E%3Cellipse cx='100' cy='14' rx='7' ry='9' fill='%23ff9e80'/%3E%3Cpath d='M93 14h14' stroke='%23fff' stroke-width='2'/%3E%3Cellipse cx='140' cy='14' rx='7' ry='9' fill='%238fd6a8'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  :root[data-season='easter'][data-theme='dark'] {
+    --paper: #17161f;
+    --paper-dim: #201f2b;
+    --sheet: #24222f;
+    --line: #3d3a4d;
+  }
+
+  /* 6 to 12 May, International Nurses Day */
+  :root[data-season='nurses'] {
+    --lime: #a8ecd8;
+    --cobalt: #0f6674;
+    --orange: #ffb3a7;
+    --lavender: #c5dcff;
+    --accent: #0f6674 !important; /* beats the per-page inline accent */
+    --paper: #eff4ef;
+    --paper-dim: #e2eae3;
+    --sheet: #fbfffc;
+    --line: #cfdbd1;
+    --season-strip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28'%3E%3Cpath d='M0 14h56l5-9 8 18 6-13 4 4h50' stroke='%2317808f' stroke-width='2.2' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M143 22c-9-6-9-14-4-14 2 0 4 2 4 3 0-1 2-3 4-3 5 0 5 8-4 14z' fill='%23f0786b'/%3E%3C/svg%3E");
+  }
+  :root[data-season='nurses'][data-theme='dark'] {
+    --paper: #101919;
+    --paper-dim: #182323;
+    --sheet: #1b2828;
+    --line: #324444;
+  }
+
+  /* 15 to 20 May, National Day */
+  :root[data-season='cameroon'] {
+    --lime: #ffd93d;
+    --cobalt: #00704f;
+    --orange: #ff8a80;
+    --lavender: #b9e6cf;
+    --accent: #00704f !important; /* beats the per-page inline accent */
+    --paper: #f5f2e4;
+    --paper-dim: #eae6d3;
+    --sheet: #fffef6;
+    --line: #d8d3bb;
+    --season-strip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28'%3E%3Cpath d='M0 3h160' stroke='%238a7f5c' stroke-width='1.5'/%3E%3Cpath d='M4 3h32l-16 20z' fill='%23007a5e'/%3E%3Cpath d='M44 3h32l-16 20z' fill='%23ce1126'/%3E%3Cpath d='M84 3h32l-16 20z' fill='%23fcd116'/%3E%3Cpath d='M124 3h32l-16 20z' fill='%23007a5e'/%3E%3Cpath d='M60 6l1.3 3.6h3.8l-3 2.3 1.1 3.7-3.2-2.2-3.2 2.2 1.1-3.7-3-2.3h3.8z' fill='%23fcd116'/%3E%3C/svg%3E");
+  }
+  :root[data-season='cameroon'][data-theme='dark'] {
+    --paper: #111a15;
+    --paper-dim: #19241e;
+    --sheet: #1c2822;
+    --line: #33433b;
+  }
+
+  /* 24 to 31 October */
+  :root[data-season='halloween'] {
+    --lime: #ffab4a;
+    --cobalt: #5a2f91;
+    --orange: #ff8a50;
+    --lavender: #cbb2f2;
+    --accent: #a84300 !important; /* beats the per-page inline accent */
+    --paper: #f6eee1;
+    --paper-dim: #ece2d1;
+    --sheet: #fffaf0;
+    --line: #ddd0ba;
+    --season-strip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28'%3E%3Cpath d='M0 3Q40 12 80 3T160 3' stroke='%237a5a9e' stroke-width='1.5' fill='none'/%3E%3Cellipse cx='40' cy='16' rx='10' ry='8' fill='%23f07a1c'/%3E%3Cpath d='M40 8V4' stroke='%234c7a34' stroke-width='3'/%3E%3Cpath d='M34 14l3-3 2 3zM41 14l2-3 3 3zM34 18h12l-3 3-2-2-2 2-2-2z' fill='%232a1608'/%3E%3Cpath d='M104 12q6-5 10 1 2-4 4-1 2-3 4 1 4-6 10-1-5 0-6 6-4-2-8 4-4-6-8-4-1-6-6-6z' fill='%237449a8'/%3E%3C/svg%3E");
+  }
+  :root[data-season='halloween'][data-theme='dark'] {
+    --paper: #17121c;
+    --paper-dim: #211a28;
+    --sheet: #251d2d;
+    --line: #40344b;
+  }
+}

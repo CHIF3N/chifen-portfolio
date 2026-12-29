@@ -8,6 +8,9 @@ import { paperLight, paperDark, titleTransformer } from './src/lib/shiki-paper.m
 
 export default defineConfig({
   site: 'https://chifen.is-a.dev',
+  redirects: {
+    '/blog/cleaning-noisy-hospital-registry-data-coltech': '/blog/cleaning-noisy-hospital-registry-data',
+  },
   markdown: {
     shikiConfig: {
       themes: { light: paperLight, dark: paperDark },
