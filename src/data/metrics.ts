@@ -64,7 +64,7 @@ export const impactMetrics: ImpactMetric[] = [
     project: 'LifeDrop / Ayodah',
     category: 'health-tech',
     status: 'verified',
-    verifiedSource: 'Partner hospital registries & Silicon Mountain Challenge 2022 dossier',
+    verifiedSource: 'Partner hospital registries & Silicon Mountain Challenge 2023 dossier',
   },
   {
     id: 'research-respondents',

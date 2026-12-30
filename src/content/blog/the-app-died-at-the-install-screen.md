@@ -22,7 +22,7 @@ That distinction is the whole reason any of this exists. A shortage is a tragedy
 
 ## What we built first
 
-Ayodah. A real platform, not a pitch. Over its run: more than 400 registered donors, 310 donations, three partner hospitals, five or more NGO partners. It won the Silicon Mountain Challenge in 2022.
+Ayodah. A real platform, not a pitch. Over its run: more than 400 registered donors, 310 donations, three partner hospitals, five or more NGO partners. It won the Silicon Mountain Challenge in 2023.
 
 By any normal measure it worked.
 
@@ -50,9 +50,9 @@ Stopped arguing. Moved to where they already were.
 
 *[Why that took as long as it did. What you had to let go of to make the call.]*
 
-LifeDrop is Ayodah's network and hospitals rebuilt inside WhatsApp. No app, no login, works on low data, English and French. The ward verifies a request before any donor is alerted. It reached the live pitch stage of MTN's YaMo Pitch Season 4 and placed third in its cohort.
+LifeDrop is Ayodah's network and hospitals rebuilt inside WhatsApp. No app, no login, works on low data, English and French. The ward verifies a request before any donor is alerted. It placed third at the MTN YaMo Pitch Season 4 South West regionals.
 
-The WhatsApp bot is still a working prototype rather than a deployed service. It ships with the Buea pilot.
+The bot is live, with about 200 users so far.
 
 ## The lesson, in your words
 

@@ -38,11 +38,11 @@ const activeRoles: Milestone[] = [
   {
     id: 'inkwave',
     track: 'community',
-    role: 'Co-Founder & Chief Executive Officer',
+    role: 'Founder',
     org: 'INKWAVE',
     orgUrl: 'https://inkwave-cm.vercel.app/',
     location: 'Buea, Cameroon',
-    period: '2023 – Present',
+    period: '2024 – Present',
     current: true,
     context:
       'Digital storytelling agency, developer advocacy studio, and tech journalism platform (Tech Chantier, The African Wave) driving regional ecosystem activations across Central and West Africa.',
@@ -62,23 +62,23 @@ const activeRoles: Milestone[] = [
     track: 'software',
     role: 'Lead Architect & Systems Developer',
     org: 'LifeDrop',
-    orgUrl: 'https://lifedropcam.netlify.app/',
+    orgUrl: 'https://lifedropcm.site/',
     location: 'Buea / Yaoundé, Cameroon',
     period: '2025 – Present',
     current: true,
     context:
       'WhatsApp Cloud API asynchronous webhook architecture for emergency blood donor matching under extreme cellular data constraints across Cameroon.',
     effort: [
-      'Architected asynchronous webhooks integrating the WhatsApp Cloud API with Python/Node.js backends and Redis queues, enabling zero-install donor triage.',
+      'Architected asynchronous webhooks integrating the WhatsApp Cloud API with a Node.js backend and Postgres, so donors and families never install an app.',
       'Implemented idempotent request queues and retry policies to prevent duplicate alerts during 2G packet loss and network reconnects.',
       'Engineered compatibility heuristic scoring blood type, geolocation proximity, and recency of last donation to match nearest eligible donors.',
     ],
     value: [
       'Reduced emergency donor matching turnaround time to under 3 minutes per automated dispatch.',
       'Eliminated app-store installation friction by routing triage entirely inside WhatsApp.',
-      'Awarded Third Place, MTN YaMo Pitch Competition Season 4.',
+      'Awarded Third Place, MTN YaMo Pitch Season 4 South West regionals.',
     ],
-    stack: ['Python', 'WhatsApp Cloud API', 'Node.js', 'Docker', 'Webhooks', 'Asynchronous Queues'],
+    stack: ['WhatsApp Cloud API', 'WhatsApp Flows', 'Node.js', 'Postgres', 'Webhooks', 'Gemini'],
   },
   {
     id: 'coastclear',
@@ -99,6 +99,42 @@ const activeRoles: Milestone[] = [
       'Standardized waste audit data pipeline for municipal and environmental agency reporting.',
     ],
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Computer Vision APIs', 'i18n'],
+  },
+  {
+    id: 'viac-developer',
+    role: 'Health Tech Developer',
+    org: 'Vision in Action Cameroon (VIAC)',
+    location: 'Buea, Cameroon',
+    period: 'Apr 2026 – Present',
+    current: true,
+    track: 'software',
+    context: "Builds and maintains the NGO's WhatsApp health bots and internal tools, and supports programme teams in the field.",
+    effort: [
+      "Built the NGO's WhatsApp health assistants, Aunty Queen (family planning and possible pregnancy) and MORIA (menstrual health), in English and French.",
+      "Turned the paper hotline form into a short chat: 9 core questions for everyone, the rest only when they apply.",
+    ],
+    value: [
+      "The Aunty Queen hotline has reached over 8,000 users.",
+      "Sensitive questions can be skipped, and anything clinical goes to a human counsellor.",
+    ],
+    stack: ['WhatsApp', 'ManyChat', 'Prompt Engineering', 'Digital Health'],
+  },
+  {
+    id: 'gods-glory',
+    role: 'Nurse',
+    org: "God's Glory Medical Centre",
+    location: 'Bamenda, Cameroon',
+    period: '2025 – Present',
+    current: true,
+    track: 'clinical',
+    context: "Bedside nursing on the surgical side.",
+    effort: [
+      "Surgical and wound care and post-operative monitoring, 20 to 30 patients per shift.",
+    ],
+    value: [
+      "Keeps the health software grounded in what a shift is actually like.",
+    ],
+    stack: ['Surgical Care', 'Wound Care', 'Post-operative Monitoring'],
   },
   {
     id: 'linkedin-local-buea',
@@ -128,8 +164,8 @@ const concludedRoles: Milestone[] = [
     track: 'clinical',
     role: 'District Data Manager & PMTCT Departmental Head',
     org: 'Kumba South District Health Service',
-    location: 'South West Region, Cameroon',
-    period: '2025 – 2026',
+    location: 'Kumba, Cameroon',
+    period: 'Jan – Jun 2026',
     current: false,
     context:
       'Supervised regional health information systems across district clinical facilities facing intermittent power and network degradation.',
@@ -169,7 +205,7 @@ const concludedRoles: Milestone[] = [
     role: 'Co-Founder & CTO / Project Manager',
     org: 'Ayodah',
     location: 'Buea, Cameroon',
-    period: '2020 – 2023',
+    period: '2022 – 2023',
     current: false,
     context:
       'Early digital health initiative addressing critical blood shortages in Cameroon via volunteer database registries.',
@@ -180,7 +216,7 @@ const concludedRoles: Milestone[] = [
     value: [
       'Built early blood donor registry database schemas and validated donor response behaviors that laid the architectural foundation for LifeDrop.',
       'Grew network to 400+ registered donors with 310 mediated donations across 3 partner hospitals and 5+ NGOs.',
-      'Winner, Silicon Mountain Challenge 2022 (Cameroon’s premier startup competition).',
+      'Winner, Silicon Mountain Challenge 2023 (Cameroon’s premier startup competition).',
     ],
     stack: ['Relational Databases', 'System Prototyping', 'Health Tech Strategy', 'Product Discovery'],
   },

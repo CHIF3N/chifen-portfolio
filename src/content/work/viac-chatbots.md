@@ -1,13 +1,13 @@
 ---
 title: MORIA and Aunty Queen
-summary: Two WhatsApp health bots for a Cameroonian NGO, reaching 240 people in four months with no promotion budget.
-role: Health tech volunteer, Vision in Action Cameroon
+summary: Two WhatsApp health bots for a Cameroonian NGO. Aunty Queen has reached over 8,000 people.
+role: Health Tech Developer, Vision in Action Cameroon
 tags: ['WhatsApp', 'health-tech', 'AI']
 status: shipped
 year: 2026
 featured: true
 order: 3
-metrics: ['240 contacts in 127 days', '~700 messages exchanged', '8.3% feedback rate', '~57 new users per month, all organic']
+metrics: ['Aunty Queen: 8,000+ users', 'MORIA: 240 users in its first 127 days', 'English and French', '9 core questions, the rest only when they apply']
 ---
 
 ## Problem
@@ -20,7 +20,7 @@ If the questions people are least likely to ask in person go unanswered, they ei
 
 ## My role
 
-Health tech volunteer, Vision in Action Cameroon. I built both bots.
+Health Tech Developer, Vision in Action Cameroon. I built both bots, and turned the NGO's paper hotline form into the short chat Aunty Queen uses.
 
 ## Stack
 
@@ -36,9 +36,11 @@ Not shown. These bots belong to Vision in Action Cameroon, so there is no public
 
 ## Architecture
 
-Built on ManyChat over WhatsApp Business for Vision in Action Cameroon, both bilingual in English and French. **MORIA** is a menstrual health companion. **Aunty Queen** covers abortion information and reproductive health. Each conversation runs on keyword triggers into quick-reply flows, saving answers to custom fields as it goes. When someone asks something outside the scripted flows, the conversation hands off to an AI reply rather than dead-ending. Sessions close with a rating.
+Built on ManyChat over WhatsApp Business for Vision in Action Cameroon, both bilingual in English and French. **MORIA** is a menstrual health companion. **Aunty Queen** is a private hotline for family planning and possible pregnancy, including abortion information. Each conversation runs on keyword triggers into quick-reply flows, saving answers to custom fields as it goes. When someone asks something outside the scripted flows, the conversation hands off to an AI reply rather than dead-ending. Sessions close with a rating.
 
 ## Outcome
+
+Aunty Queen has reached over 8,000 users.
 
 Over 127 days, from 17 February to 24 June 2026, MORIA reached 240 unique users and exchanged roughly 700 messages, averaging 2.9 messages per user. Around 20 people sent unprompted feedback, a rate of 8.3%. Every one of those 240 contacts arrived organically, with no paid promotion and no formal outreach campaign in that window. Menstrual health drew the heaviest traffic by a clear margin.
 

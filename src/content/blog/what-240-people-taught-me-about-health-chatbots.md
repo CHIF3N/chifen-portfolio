@@ -8,7 +8,7 @@ draft: false
 
 Between February and June this year I ran two WhatsApp health bots for Vision in Action Cameroon. MORIA handles menstrual health. Aunty Queen covers abortion information and reproductive health. Both live on ManyChat, both work in English and French.
 
-In 127 days they reached 240 people and exchanged around 700 messages. Nobody was paid to promote them. There was no campaign, no launch push, no budget. People found them and told other people.
+In 127 days MORIA reached 240 people and exchanged around 700 messages. Nobody was paid to promote it. There was no campaign, no launch push, no budget. People found it and told other people.
 
 Here is what those 240 conversations actually taught me.
 
