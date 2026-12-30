@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "person": {
   "name": "Chifen Sama Nduma",
   "alsoKnownAs": [
@@ -15,13 +15,14 @@
    "linkedin": "https://www.linkedin.com/in/chif3n/",
    "github": "https://github.com/CHIF3N"
   },
-  "resume": "/cv (printable, save as PDF from the print dialog)",
+  "resume": "/cv (has a Download CV button for the PDF)",
   "bio": [
    "Registered nurse (HND Nursing 2022 to 2025, then a top-up BSc in Nursing Science, 2025 to 2026, at Gracious Higher Institute of Excellence, Buea, mentored by the University of Bamenda).",
    "Self-taught software engineer. Builds health technology for low-bandwidth, low-resource settings in Cameroon, often on WhatsApp because that is where people already are.",
-   "Was District Data Manager and PMTCT Head for Kumba South Health District at the same time (2025 to 2026).",
-   "Co-founded Ayodah (blood donor platform, 2020). Ayodah won the Silicon Mountain Challenge in 2022, with 400+ registered donors and 310 donations, 3 partner hospitals and 5+ NGO partners.",
-   "Founded LifeDrop, a blood donor network on WhatsApp. LifeDrop placed third at MTN YaMo Pitch Season 4. The LifeDrop website is live; the WhatsApp bot is a working prototype, not a deployed service. Donors are never paid for blood.",
+   "Was District Data Manager and PMTCT Head for Kumba South Health District at the same time (January to June 2026).",
+   "Health Tech Developer at Vision in Action Cameroon since April 2026. Founder of Inkwave since 2024. Nurse at God's Glory Medical Centre, Bamenda, since 2025.",
+   "Co-founded Ayodah (blood donor platform, 2022). Ayodah won the Silicon Mountain Challenge in 2023, with 400+ registered donors and 310 donations, 3 partner hospitals and 5+ NGO partners.",
+   "Founded LifeDrop, a blood donor network on WhatsApp. LifeDrop placed third at the MTN YaMo Pitch Season 4 South West regionals in 2026. The WhatsApp bot is live, with about 200 users so far. Website: lifedropcm.site. Donors are never paid for blood.",
    "Defended a BSc dissertation on 25 July 2026: a 387-respondent study (419 distributed, 92.4% response rate) at Buea Regional Hospital on knowledge, attitudes and factors influencing AI in clinical decision-making.",
    "Spoke at PyCon & UbuCon Cameroon 2026.",
    "HND awards: Best Overall Student, Best Nursing Student, Innovative Excellence Award, Best Creative Thinker, Proactive Student Award.",
@@ -63,14 +64,14 @@
    "title": "Ayodah",
    "summary": "The blood donor platform that came first, won a national challenge, and then taught me why it had to be rebuilt.",
    "role": "Co-founder",
-   "year": 2020,
+   "year": 2022,
    "status": "shipped",
    "metrics": [
     "400+ registered donors",
     "310 donations",
     "3 partner hospitals",
     "5+ NGO partners",
-    "Winner, Silicon Mountain Challenge 2022"
+    "Winner, Silicon Mountain Challenge 2023"
    ],
    "details": "Problem\n\nPatients in urgent need of blood in Cameroon had no coordinated way to reach voluntary donors. A request for a specific blood type moved by word of mouth, phone calls, and hospital corridors, with no network connecting the people who needed blood to the people willing to give it.\n\n Why it matters\n\nA city can have enough blood somewhere in it while a specific patient still does not get it in time, because nobody connects supply to a request fast enough. Closing that gap, not manufacturing more blood, is what a donor network is for.\n\n My role\n\nCo-founder. I helped build and run the donor network, and I carried what it taught me directly into LifeDrop.\n\n Stack\n\nThe website ran on HTML, CSS, and WordPress. The mobile app version was outsourced to a third-party developer.\n\n Challenges\n\nAyodah died at the install screen.\n\nPeople downloaded the app once, used it, and never opened it ag…"
   },
@@ -106,13 +107,13 @@
    "role": "Founder and CEO",
    "year": 2026,
    "status": "live",
-   "liveUrl": "https://lifedropcam.netlify.app/",
+   "liveUrl": "https://lifedropcm.site/",
    "metrics": [
-    "3rd place, MTN YaMo Season 4",
-    "Buea pilot target: 1,000 donors, 200 matches",
+    "Live, about 200 users so far",
+    "3rd place, MTN YaMo Pitch Season 4 South West regionals",
     "Inherits the Ayodah network: 3 partner hospitals"
    ],
-   "details": "Problem\n\nWhen a hospital in Cameroon runs out of blood, the search falls on the family. Door to door, call by call, while the clock runs. The blood usually exists. It is somewhere in the same city, walking around in a stranger's veins. Nobody can find it in time.\n\n Why it matters\n\nThat reframe is the whole company. Blood is not scarce here. It is unfindable. Scarcity is a tragedy you accept. Findability is a coordination problem, and coordination is something you can build. Every hour spent searching door to door is an hour a ward is waiting on a transfusion it cannot schedule around.\n\n My role\n\nFounder and CEO. I built the product and run the WhatsApp side of the operation day to day. The hospital relationships are the ones that carried over from Ayodah, not new ones I had to build from nothing.\n\n Stack\n\nHand-written HTML5 and CSS (custom properties, clamp(), grid and flex), with vanill…"
+   "details": "Problem\n\nWhen a hospital in Cameroon runs out of blood, the search falls on the family. Door to door, call by call, while the clock runs. The blood usually exists. It is somewhere in the same city, walking around in a stranger's veins. Nobody can find it in time.\n\n Why it matters\n\nThat reframe is the whole company. Blood is not scarce here. It is unfindable. Scarcity is a tragedy you accept. Findability is a coordination problem, and coordination is something you can build. Every hour spent searching door to door is an hour a ward is waiting on a transfusion it cannot schedule around.\n\n My role\n\nFounder and CEO. I built the product and run the WhatsApp side of the operation day to day. The hospital relationships are the ones that carried over from Ayodah, not new ones I had to build from nothing.\n\n Stack\n\nThe bot runs on Node.js and the WhatsApp Cloud API, with Postgres for donors and re…"
   },
   {
    "url": "/work/lockedin",
@@ -168,17 +169,17 @@
   {
    "url": "/work/viac-chatbots",
    "title": "MORIA and Aunty Queen",
-   "summary": "Two WhatsApp health bots for a Cameroonian NGO, reaching 240 people in four months with no promotion budget.",
-   "role": "Health tech volunteer, Vision in Action Cameroon",
+   "summary": "Two WhatsApp health bots for a Cameroonian NGO. Aunty Queen has reached over 8,000 people.",
+   "role": "Health Tech Developer, Vision in Action Cameroon",
    "year": 2026,
    "status": "shipped",
    "metrics": [
-    "240 contacts in 127 days",
-    "~700 messages exchanged",
-    "8.3% feedback rate",
-    "~57 new users per month, all organic"
+    "Aunty Queen: 8,000+ users",
+    "MORIA: 240 users in its first 127 days",
+    "English and French",
+    "9 core questions, the rest only when they apply"
    ],
-   "details": "Problem\n\nMenstrual health and abortion information are two subjects people are least likely to walk into a clinic and ask about out loud.\n\n Why it matters\n\nIf the questions people are least likely to ask in person go unanswered, they either go to an unreliable source or go unanswered entirely. A channel people already use privately, WhatsApp, removes the barrier of asking a person face to face.\n\n My role\n\nHealth tech volunteer, Vision in Action Cameroon. I built both bots.\n\n Stack\n\nManyChat over WhatsApp Business.\n\n Challenges\n\nA pattern kept repeating: people tried to get clinical advice out of it, diagnoses, interpretations of blood work, personal medical guidance. The bot had to correctly flag these as beyond its scope and redirect, rather than attempt an answer it had no business giving.\n\n Screenshots\n\nNot shown. These bots belong to Vision in Action Cameroon, so there is no public l…"
+   "details": "Problem\n\nMenstrual health and abortion information are two subjects people are least likely to walk into a clinic and ask about out loud.\n\n Why it matters\n\nIf the questions people are least likely to ask in person go unanswered, they either go to an unreliable source or go unanswered entirely. A channel people already use privately, WhatsApp, removes the barrier of asking a person face to face.\n\n My role\n\nHealth Tech Developer, Vision in Action Cameroon. I built both bots, and turned the NGO's paper hotline form into the short chat Aunty Queen uses.\n\n Stack\n\nManyChat over WhatsApp Business.\n\n Challenges\n\nA pattern kept repeating: people tried to get clinical advice out of it, diagnoses, interpretations of blood work, personal medical guidance. The bot had to correctly flag these as beyond its scope and redirect, rather than attempt an answer it had no business giving.\n\n Screenshots\n\nNot …"
   }
  ],
  "research": [
