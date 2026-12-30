@@ -7,7 +7,7 @@ status: live
 liveUrl: https://inkwave-cm.vercel.app/
 year: 2026
 featured: false
-order: 10
+order: 17
 ---
 
 ## Problem

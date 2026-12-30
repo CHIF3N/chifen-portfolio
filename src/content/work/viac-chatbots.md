@@ -6,7 +6,7 @@ tags: ['WhatsApp', 'health-tech', 'AI']
 status: shipped
 year: 2026
 featured: true
-order: 3
+order: 4
 metrics: ['Aunty Queen: 8,000+ users', 'MORIA: 240 users in its first 127 days', 'English and French', '9 core questions, the rest only when they apply']
 ---
 
