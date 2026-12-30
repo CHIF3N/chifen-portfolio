@@ -24,7 +24,7 @@ export const masterCvData = {
     inkwave: 'https://inkwave-cm.vercel.app/',
   },
 
-  summary: `Registered nurse (HND + BSc) and self-trained software engineer. Specializes in open-source technologies, workflow automations, and resilient low-bandwidth health platforms. Built systems impacting 5,000+ lives with an accumulated reach of 8,500+ people across 4 countries with zero margin for error. Software engineering is entirely self-taught through hands-on system building and open-source grit; clinical intuition forged at the hospital bedside. Lead Architect of LifeDrop, Lead Engineer at CoastClear, and Co-Founder & CEO of INKWAVE.`,
+  summary: `Registered nurse (HND + BSc) and self-trained software engineer. Specializes in open-source technologies, workflow automations, and resilient low-bandwidth health platforms. Built systems impacting 5,000+ lives with an accumulated reach of 8,500+ people across 4 countries with zero margin for error. Software engineering is entirely self-taught through hands-on system building and open-source grit; clinical intuition forged at the hospital bedside. Lead Architect of LifeDrop, Lead Engineer at CoastClear, and Founder of INKWAVE.`,
 
   softwareTraining: {
     type: 'Self-Trained / Autodidactic Engineer (Open Source & Automations)',
@@ -37,11 +37,11 @@ export const masterCvData = {
    */
   activeRoles: [
     {
-      role: 'Co-Founder & Chief Executive Officer',
+      role: 'Founder',
       org: 'INKWAVE',
       orgUrl: 'https://inkwave-cm.vercel.app/',
       location: 'Buea, Cameroon',
-      period: '2023 – Present',
+      period: '2024 – Present',
       current: true,
       track: 'community',
       trackLabel: 'Community & Strategic Leadership (Green)',
@@ -60,7 +60,7 @@ export const masterCvData = {
     {
       role: 'Lead Architect & Systems Developer',
       org: 'LifeDrop',
-      orgUrl: 'https://lifedropcam.netlify.app/',
+      orgUrl: 'https://lifedropcm.site/',
       location: 'Buea / Yaoundé, Cameroon',
       period: '2025 – Present',
       current: true,
@@ -68,16 +68,16 @@ export const masterCvData = {
       trackLabel: 'Software Engineering (Purple)',
       focus: 'WhatsApp Cloud API asynchronous webhook architecture for emergency blood donor matching across Cameroon.',
       effort: [
-        'Architected asynchronous webhooks integrating the WhatsApp Cloud API with Python/Node.js backends and Redis queues, enabling zero-install donor triage.',
+        'Architected asynchronous webhooks integrating the WhatsApp Cloud API with a Node.js backend and Postgres, so donors and families never install an app.',
         'Implemented idempotent request queues and retry policies to prevent duplicate donor alerts during 2G packet loss and network reconnects.',
         'Engineered compatibility heuristic scoring blood type, geolocation proximity, and recency of last donation to match nearest eligible donors.',
       ],
       value: [
         'Reduced emergency donor matching turnaround time to under 3 minutes per automated dispatch.',
         'Eliminated app-store installation friction by routing triage entirely inside WhatsApp.',
-        'Third place, MTN YaMo Pitch Competition Season 4.',
+        'Third place, MTN YaMo Pitch Season 4 South West regionals.',
       ],
-      skills: ['Python', 'WhatsApp Cloud API', 'Node.js', 'Docker', 'Webhooks', 'Asynchronous Queues'],
+      skills: ['WhatsApp Cloud API', 'WhatsApp Flows', 'Node.js', 'Postgres', 'Webhooks', 'Gemini'],
     },
     {
       role: 'Lead Engineer',
@@ -97,6 +97,42 @@ export const masterCvData = {
         'Standardized waste audit data pipeline for municipal and environmental agency reporting.',
       ],
       skills: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Computer Vision APIs', 'i18n'],
+    },
+    {
+      role: 'Health Tech Developer',
+      org: 'Vision in Action Cameroon (VIAC)',
+      location: 'Buea, Cameroon',
+      period: 'Apr 2026 – Present',
+      current: true,
+      track: 'software',
+      trackLabel: 'Software Engineering (Purple)',
+      focus: "Builds and maintains the NGO's WhatsApp health bots and internal tools, and supports programme teams in the field.",
+      effort: [
+        "Built the NGO's WhatsApp health assistants, Aunty Queen (family planning and possible pregnancy) and MORIA (menstrual health), in English and French.",
+        "Turned the paper hotline form into a short chat: 9 core questions for everyone, the rest only when they apply.",
+      ],
+      value: [
+        "The Aunty Queen hotline has reached over 8,000 users.",
+        "Sensitive questions can be skipped, and anything clinical goes to a human counsellor.",
+      ],
+      skills: ['WhatsApp', 'ManyChat', 'Prompt Engineering', 'Digital Health'],
+    },
+    {
+      role: 'Nurse',
+      org: "God's Glory Medical Centre",
+      location: 'Bamenda, Cameroon',
+      period: '2025 – Present',
+      current: true,
+      track: 'clinical',
+      trackLabel: 'Clinical & Health Data Systems (Cyan)',
+      focus: "Bedside nursing on the surgical side.",
+      effort: [
+        "Surgical and wound care and post-operative monitoring, 20 to 30 patients per shift.",
+      ],
+      value: [
+        "Keeps the health software grounded in what a shift is actually like.",
+      ],
+      skills: ['Surgical Care', 'Wound Care', 'Post-operative Monitoring'],
     },
     {
       role: 'Community Ambassador',
@@ -126,8 +162,8 @@ export const masterCvData = {
     {
       role: 'District Data Manager & PMTCT Departmental Head',
       org: 'Kumba South District Health Service',
-      location: 'South West Region, Cameroon',
-      period: '2025 – 2026',
+      location: 'Kumba, Cameroon',
+      period: 'Jan – Jun 2026',
       current: false,
       track: 'clinical',
       trackLabel: 'Clinical & Health Data Systems (Cyan)',
@@ -165,7 +201,7 @@ export const masterCvData = {
       role: 'Co-Founder & CTO / Project Manager',
       org: 'Ayodah',
       location: 'Buea, Cameroon',
-      period: '2020 – 2023',
+      period: '2022 – 2023',
       current: false,
       track: 'software',
       trackLabel: 'Software Engineering (Purple)',
@@ -177,7 +213,7 @@ export const masterCvData = {
       value: [
         'Validated donor response behaviors across clinical wards, establishing the architectural and operational foundation that directly inspired LifeDrop.',
         'Built a 400+ donor registry with 310 mediated donations across 3 partner hospitals and 5+ NGOs.',
-        'Winner, Silicon Mountain Challenge 2022 (Cameroon’s premier startup competition).',
+        'Winner, Silicon Mountain Challenge 2023 (Cameroon’s premier startup competition).',
       ],
       skills: ['Relational Databases', 'System Prototyping', 'Health Tech Strategy', 'Product Discovery'],
     },
@@ -196,11 +232,11 @@ export const masterCvData = {
    */
   speakingAndCivic: [
     {
-      role: 'Keynote Speaker',
+      role: 'Speaker',
       event: 'PyCon & UbuCon Cameroon 2026 (Yaoundé)',
       date: 'September 2026',
       topic: 'Building WhatsApp-Based Health Tech Networks in Low-Connectivity Environments',
-      artifacts: 'Delivered live keynote presentation and automated system demonstration.',
+      artifacts: 'Gave a talk and a live demo of LifeDrop.',
     },
     {
       role: 'Speaker',
@@ -225,8 +261,8 @@ export const masterCvData = {
   projects: [
     {
       name: 'LifeDrop',
-      url: 'https://lifedropcam.netlify.app/',
-      tags: ['WhatsApp Cloud API', 'Python', 'Node.js', 'Docker', 'Redis'],
+      url: 'https://lifedropcm.site/',
+      tags: ['WhatsApp Cloud API', 'WhatsApp Flows', 'Node.js', 'Postgres', 'Gemini'],
       description:
         'Emergency blood donor dispatch system operating under extreme cellular data constraints. Asynchronous WhatsApp Cloud API webhooks with idempotent queues, donor-proximity heuristics, and zero-install triage.',
     },
@@ -259,18 +295,18 @@ export const masterCvData = {
         'Logistic regression model on anonymised clinical records. Risk stratification across 5 maternal outcome variables deployed as a lightweight REST endpoint for midwife tablets.',
     },
     {
-      name: 'MORIA Nurse Intern Assistant',
+      name: 'Nurse Intern Assistant',
       url: null,
       tags: ['React Native', 'Expo', 'SQLite', 'Offline-first'],
       description:
         'Offline-first mobile reference tool for nurse interns: drug dosage calculation, emergency resuscitation protocols, and patient handover checklists.',
     },
     {
-      name: 'VIAC Chatbots',
+      name: 'Aunty Queen and MORIA',
       url: null,
-      tags: ['n8n', 'WhatsApp Cloud API', 'Health-tech'],
+      tags: ['ManyChat', 'WhatsApp', 'Health-tech'],
       description:
-        'Bilingual health information chatbots for an NGO cervical cancer awareness campaign. 200+ patient queries handled in the pilot month.',
+        'Two bilingual WhatsApp health assistants for Vision in Action Cameroon. Aunty Queen covers family planning and possible pregnancy (8,000+ users); MORIA covers menstrual health.',
     },
   ],
 
@@ -289,7 +325,7 @@ export const masterCvData = {
       period: '2025 – 2026',
       highlights: [
         'Dissertation: AI-assisted clinical decision-making readiness among health workers at Buea Regional Hospital (387 respondents, 92.4% response rate)',
-        'Third place, MTN YaMo Pitch Competition Season 4 (LifeDrop)',
+        'Third place, MTN YaMo Pitch Season 4 South West regionals (LifeDrop)',
       ],
     },
     {
@@ -312,8 +348,8 @@ export const masterCvData = {
     'Innovative Excellence Award',
     'Best Creative Thinker',
     'Proactive Student Award',
-    '3rd Place, MTN YaMo Pitch Season 4 (LifeDrop, 2026)',
-    'Winner, Silicon Mountain Challenge 2022 (Ayodah)',
+    '3rd Place, MTN YaMo Pitch Season 4 South West regionals (LifeDrop, 2026)',
+    'Winner, Silicon Mountain Challenge 2023 (Ayodah)',
   ],
 
   certifications: [

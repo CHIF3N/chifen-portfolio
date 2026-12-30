@@ -4,11 +4,11 @@ summary: The blood donor platform that came first, won a national challenge, and
 role: Co-founder
 tags: ['health-tech', 'product', 'community']
 status: shipped
-year: 2020
+year: 2022
 cover: ../../assets/covers/ayodah.jpg
 featured: false
 order: 2
-metrics: ['400+ registered donors', '310 donations', '3 partner hospitals', '5+ NGO partners', 'Winner, Silicon Mountain Challenge 2022']
+metrics: ['400+ registered donors', '310 donations', '3 partner hospitals', '5+ NGO partners', 'Winner, Silicon Mountain Challenge 2023']
 ---
 
 ## Problem
@@ -48,7 +48,7 @@ Donor and blood-type matching ran on a database lookup. Hospital coordination wa
 
 ## Outcome
 
-Ayodah connected patients in urgent need of blood with voluntary donors, and pushed a culture of voluntary donation across Cameroon. It was a real platform with a real network behind it, not a pitch deck. It won the Silicon Mountain Challenge in 2022.
+Ayodah connected patients in urgent need of blood with voluntary donors, and pushed a culture of voluntary donation across Cameroon. It was a real platform with a real network behind it, not a pitch deck. It won the Silicon Mountain Challenge in 2023.
 
 Over its run it supported 310 donations through a network of more than 400 registered donors, working with three partner hospitals and five or more NGO partners.
 
