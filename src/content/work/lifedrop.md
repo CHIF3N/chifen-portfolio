@@ -5,11 +5,11 @@ role: Founder and CEO
 tags: ['WhatsApp', 'AI', 'health-tech', 'product']
 status: live
 year: 2026
-liveUrl: https://lifedropcam.netlify.app/
+liveUrl: https://lifedropcm.site/
 cover: ../../assets/covers/lifedrop.png
 featured: true
 order: 1
-metrics: ['3rd place, MTN YaMo Season 4', 'Buea pilot target: 1,000 donors, 200 matches', 'Inherits the Ayodah network: 3 partner hospitals']
+metrics: ['Live, about 200 users so far', '3rd place, MTN YaMo Pitch Season 4 South West regionals', 'Inherits the Ayodah network: 3 partner hospitals']
 ---
 
 ## Problem
@@ -26,7 +26,7 @@ Founder and CEO. I built the product and run the WhatsApp side of the operation 
 
 ## Stack
 
-Hand-written HTML5 and CSS (custom properties, `clamp()`, grid and flex), with vanilla JS for the hero animation and scroll reveals. No framework, no React. The WhatsApp bot and MTN MoMo integration are the pilot-stage prototype pieces, not yet a deployed backend.
+The bot runs on Node.js and the WhatsApp Cloud API, with Postgres for donors and requests and WhatsApp Flows for the forms. Gemini answers general donor questions but cannot see screening data.
 
 ## Challenges
 
@@ -36,12 +36,16 @@ We spent a year arguing with our own users about where they should ask for help.
 
 ## Screenshots
 
-The donor flow on the website is live and walkable today, not a mockup: [lifedropcam.netlify.app](https://lifedropcam.netlify.app/).
+This one-minute video walks through a blood request. The bot's messages are its own wording, shortened. The names, answers and donors are sample data.
 
-The WhatsApp bot is a working prototype, so these screens come from a test number: registering as a donor in a few taps, then logging a blood request and getting matched donors in Buea.
+<video controls playsinline preload="none" poster="/video/lifedrop-whatsapp-demo.jpg" aria-label="LifeDrop WhatsApp demo, with music and no speech" style="width:100%;aspect-ratio:16/9;border-radius:1rem"><source src="/video/lifedrop-whatsapp-demo.mp4" type="video/mp4"></video>
 
-![LifeDrop's WhatsApp prototype on a test number: the welcome menu and donor registration flow](/work/lifedrop/whatsapp-register.jpg)
-![LifeDrop's WhatsApp prototype: a returning donor logs a blood request with blood type, city, hospital and urgency](/work/lifedrop/whatsapp-request.jpg)
+You can [try the bot on WhatsApp](https://wa.me/237686001785) or read more at [lifedropcm.site](https://lifedropcm.site/). It is a real service, so please only confirm a request if someone needs blood.
+
+These are earlier screens from a test number: registering as a donor, then logging a request and getting matched donors in Buea.
+
+![LifeDrop on a WhatsApp test number: the welcome menu and donor registration flow](/work/lifedrop/whatsapp-register.jpg)
+![LifeDrop on a WhatsApp test number: a returning donor logs a blood request with blood type, city, hospital and urgency](/work/lifedrop/whatsapp-request.jpg)
 
 ## Architecture
 
@@ -56,7 +60,9 @@ Payment runs on MTN MoMo, on the requester's own PIN, receipted and traceable. D
 
 ## Outcome
 
-The website is live and the donor flow is walkable today. The production WhatsApp bot is a working prototype, not a deployed service. It ships with the Buea pilot. The 1,000 donors and 200 matches figure is the pilot's six-month target from the MTN YaMo funding ask, not a number already reached. I would rather show you the real stage than claim something that is not running yet.
+The bot is live, with about 200 users so far. LifeDrop took third place and a grant at the MTN YaMo Pitch Season 4 South West regionals in 2026.
+
+The Buea pilot target is 1,000 donors and 200 matches in six months. That is the goal from the funding ask, not a number already reached.
 
 ## Lessons learned
 

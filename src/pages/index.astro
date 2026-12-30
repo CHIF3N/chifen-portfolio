@@ -116,12 +116,12 @@ const contactSheet = [
 ];
 
 const milestones = [
-  { year: '2020', text: 'Co-founded Ayodah, a blood donor platform.' },
-  { year: '2022', text: 'Ayodah won the Silicon Mountain Challenge.' },
+  { year: '2022', text: 'Co-founded Ayodah, a blood donor platform.' },
+  { year: '2023', text: 'Ayodah won the Silicon Mountain Challenge.' },
   { year: '2022–25', text: 'HND Nursing. Best Overall Student, Best Nursing Student.' },
-  { year: '2025–26', text: 'District Data Manager & PMTCT Head, Kumba South.' },
+  { year: '2026', text: 'District Data Manager & PMTCT Head, Kumba South.' },
   { year: '2026', text: 'BSc Nursing. Defended a 387-respondent AI study.' },
-  { year: '2026', text: 'LifeDrop placed 3rd at MTN YaMo Pitch Season 4.' },
+  { year: '2026', text: 'LifeDrop placed 3rd at the MTN YaMo Pitch Season 4 South West regionals.' },
   { year: '2026', text: 'Spoke at PyCon & UbuCon Cameroon.' },
   { year: 'now', text: 'Building LifeDrop, a blood donor network on WhatsApp.' },
 ];
@@ -202,7 +202,7 @@ const questTones = ['sticky-note--paper', 'sticky-note--orange', 'sticky-note--l
           </div>
           <div class="sticky-note sticky-note--orange note-c enter-drop" style="--r:-2deg;--d:1.35s" data-drag>
             <p class="eyebrow !text-[#191919]/60">LifeDrop</p>
-            <p class="hand mt-1 text-[1.45rem]">3rd place, MTN YaMo Pitch Season 4</p>
+            <p class="hand mt-1 text-[1.45rem]">3rd place, MTN YaMo Pitch Season 4 South West regionals</p>
           </div>
         </div>
 
@@ -289,8 +289,8 @@ const questTones = ['sticky-note--paper', 'sticky-note--orange', 'sticky-note--l
     <!-- LifeDrop: the product window -->
     <article class="work-row mt-14 grid items-center gap-8 lg:grid-cols-[1.35fr_1fr] lg:gap-12" data-reveal>
       <div class="stack rounded-xl" style="rotate:-1deg"><a href={withBase(`/work/${lifedrop.id}`)} class="window lift block" aria-label={`${lifedrop.data.title} case study`}>
-        <span class="window-bar"><span class="window-dots"><i /><i /><i /></span><span class="window-url">lifedropcam.netlify.app</span></span>
-        <Image src={lifedropCover} alt="The LifeDrop website: 'Be their hero today' beside a WhatsApp conversation matching a donor." widths={[600, 900, 1200]} sizes="(max-width: 1024px) 92vw, 56vw" loading="lazy" class="block w-full" />
+        <span class="window-bar"><span class="window-dots"><i /><i /><i /></span><span class="window-url">LifeDrop on WhatsApp</span></span>
+        <Image src={lifedropCover} alt="A LifeDrop blood request on WhatsApp, ready to check before anyone is messaged. Sample data." widths={[600, 900, 1200]} sizes="(max-width: 1024px) 92vw, 56vw" loading="lazy" class="block w-full" />
       </a></div>
       <div>
         <div class="flex flex-wrap items-center gap-3"><StatusStamp status={lifedrop.data.status} /><span class="text-sm text-slate">{lifedrop.data.year} · {lifedrop.data.role}</span></div>

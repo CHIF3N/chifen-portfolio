@@ -123,15 +123,18 @@ Required for Admin Studio (Next.js):
 These were checked against source documents and live sites. Do not let a draft
 reintroduce the wrong version.
 
-- Ayodah won the Silicon Mountain Challenge in **2022**, not 2023.
+- The December 2026 CV wins wherever the site and the CV disagree (Chifen, 30 Dec 2026).
+- Ayodah was co-founded in **2022** and won the Silicon Mountain Challenge in **2023**, not 2022.
 - The traction figures are **400+ registered donors** and **310 donations**, which are two different numbers. Three partner hospitals, five or more NGO partners.
-- The LifeDrop **website** is live. The **WhatsApp bot is a working prototype**, not a deployed service. Never claim otherwise.
+- LifeDrop is **live** on WhatsApp with **about 200 users**. Site: lifedropcm.site. Bot: +237 686 001 785. The 682 333 905 number is customer service, not the bot.
+- Aunty Queen has **8,000+ users**. The 240 users in 127 days figure is **MORIA** only.
+- Founder of Inkwave since **2024**. Health Tech Developer at VIAC since **April 2026**. Nurse at God's Glory Medical Centre, Bamenda, since 2025.
 - Donors are never paid for blood. The coordination fee is paid by the requester and never reaches the donor.
 - MORIA has **three core flows**, not six.
 - The research is **387 respondents** from 419 distributed, a 92.4% response rate.
 - CAMIHN and Health Tech for All Foundation are deliberately left off the **public** site. They may appear in the private Admin CV Studio's masterCvData if needed for specific applications.
 - The abortion georegistry demo runs on **entirely synthetic data**. That must stay stated wherever it appears.
-- Role at Kumba South: **District Data Manager AND PMTCT Head** — these are both held simultaneously, not sequential.
+- Role at Kumba South: **District Data Manager AND PMTCT Head** — held at the same time, **January to June 2026**.
 - He is **not** doing a master's (M.Tech, COLTECH) at the moment. Do not list one as current or completed.
 - At PyCon & UbuCon Cameroon 2026 he was a **speaker**, not a keynote speaker. Never write "keynote".
-- LifeDrop MTN YaMo result: **third place** (not first, not second).
+- LifeDrop MTN YaMo result: **third place at the Season 4 South West regionals** (not first, not second, not national).

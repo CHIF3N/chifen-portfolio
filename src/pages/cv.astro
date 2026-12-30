@@ -18,7 +18,7 @@ const education = [
     period: '2025 – 2026',
     highlights: [
       'Dissertation: AI-assisted clinical decision-making readiness among health workers at Buea Regional Hospital (387 respondents, 92.4% response rate)',
-      'Third place, MTN YaMo Pitch Competition Season 4 (LifeDrop)',
+      'Third place, MTN YaMo Pitch Season 4 South West regionals (LifeDrop)',
     ],
   },
   {
@@ -41,25 +41,25 @@ const activeExperience = [
   {
     role: 'Lead Architect & Systems Developer',
     org: 'LifeDrop',
-    url: 'https://lifedropcam.netlify.app/',
+    url: 'https://lifedropcm.site/',
     location: 'Buea / Yaoundé, Cameroon',
     period: '2025 – Present',
     domain: 'health-tech',
     domainBadge: '🏥 Health Tech & Emergency Triage',
     type: 'Venture · Active',
     items: [
-      'Architected asynchronous webhooks integrating the WhatsApp Cloud API with Python/Node.js backends and Redis queues, enabling zero-install donor triage.',
+      'Architected asynchronous webhooks integrating the WhatsApp Cloud API with a Node.js backend and Postgres, so donors and families never install an app.',
       'Reduced emergency donor matching turnaround time to under 3 minutes per automated dispatch.',
       'Implemented idempotent request queues and retry policies to prevent duplicate alerts during 2G packet loss.',
-      'Awarded 3rd Place in the MTN YaMo Pitch Competition Season 4.',
+      'Awarded 3rd Place in the MTN YaMo Pitch Season 4 South West regionals.',
     ],
   },
   {
-    role: 'Co-Founder & Chief Executive Officer',
+    role: 'Founder',
     org: 'INKWAVE',
     url: 'https://inkwave-cm.vercel.app/',
     location: 'Buea, Cameroon',
-    period: '2023 – Present',
+    period: '2024 – Present',
     domain: 'tech',
     domainBadge: '💻 Software & Venture Engineering',
     type: 'Leadership · Active',
@@ -85,6 +85,32 @@ const activeExperience = [
     ],
   },
   {
+    role: 'Health Tech Developer',
+    org: 'Vision in Action Cameroon (VIAC)',
+    location: 'Buea, Cameroon',
+    period: 'Apr 2026 – Present',
+    domain: 'health-tech',
+    domainBadge: '🏥 Digital Health & WhatsApp',
+    type: 'NGO · Active',
+    items: [
+      "Built the NGO's WhatsApp health assistants, Aunty Queen (family planning and possible pregnancy) and MORIA (menstrual health), in English and French.",
+      "Turned the paper hotline form into a short chat: 9 core questions for everyone, the rest only when they apply.",
+      "The Aunty Queen hotline has reached over 8,000 users. Sensitive questions can be skipped, and anything clinical goes to a human counsellor.",
+    ],
+  },
+  {
+    role: 'Nurse',
+    org: "God's Glory Medical Centre",
+    location: 'Bamenda, Cameroon',
+    period: '2025 – Present',
+    domain: 'clinical',
+    domainBadge: '🩺 Clinical Practice',
+    type: 'Clinical · Active',
+    items: [
+      "Surgical and wound care and post-operative monitoring, 20 to 30 patients per shift.",
+    ],
+  },
+  {
     role: 'Community Ambassador',
     org: 'LinkedIn Local Buea',
     location: 'Buea, Cameroon',
@@ -104,8 +130,8 @@ const concludedExperience = [
   {
     role: 'District Data Manager & PMTCT Departmental Head',
     org: 'Kumba South District Health Service',
-    location: 'South West Region, Cameroon',
-    period: '2025 – 2026',
+    location: 'Kumba, Cameroon',
+    period: 'Jan – Jun 2026',
     domain: 'clinical',
     domainBadge: '🩺 Clinical Practice & PMTCT',
     type: 'Clinical Leadership · Concluded',
@@ -133,14 +159,14 @@ const concludedExperience = [
     role: 'Co-Founder & CTO / Project Manager',
     org: 'Ayodah Blood Donor Platform',
     location: 'Buea, Cameroon',
-    period: '2020 – 2023',
+    period: '2022 – 2023',
     domain: 'health-tech',
     domainBadge: '🏥 Health Tech & Donor Coordination',
     type: 'Venture · Concluded',
     items: [
       'Designed relational database schemas and prototype mobile interfaces for volunteer blood donor coordination.',
       'Validated donor response behaviors across clinical wards; built 400+ donor registry with 310 mediated donations across 3 partner hospitals.',
-      'Won the Silicon Mountain Challenge 2022 (Cameroon’s premier startup competition).',
+      'Won the Silicon Mountain Challenge 2023 (Cameroon’s premier startup competition).',
     ],
   },
 ];
@@ -176,12 +202,12 @@ const speakingAndCivic = [
 const projects = [
   {
     name: 'LifeDrop',
-    url: 'https://lifedropcam.netlify.app/',
+    url: 'https://lifedropcm.site/',
     domain: 'health-tech',
     domainBadge: '🏥 Health Tech & Triage',
     summary:
       'Emergency blood donor dispatch system operating under extreme cellular data constraints. Asynchronous WhatsApp Cloud API webhooks with idempotent queues, donor-proximity heuristics, and zero-install triage.',
-    tags: ['WhatsApp Cloud API', 'Python', 'Node.js', 'Docker', 'Redis'],
+    tags: ['WhatsApp Cloud API', 'WhatsApp Flows', 'Node.js', 'Postgres', 'Gemini'],
   },
   {
     name: 'AI Clinical Decision-Making Research',
@@ -202,7 +228,7 @@ const projects = [
     tags: ['Python', 'scikit-learn', 'REST API', 'Clinical ML'],
   },
   {
-    name: 'MORIA Nurse Intern Assistant',
+    name: 'Nurse Intern Assistant',
     url: undefined,
     domain: 'clinical',
     domainBadge: '🩺 Clinical Bedside Tools',
@@ -211,13 +237,13 @@ const projects = [
     tags: ['React Native', 'Expo', 'SQLite', 'Offline-first'],
   },
   {
-    name: 'VIAC Chatbots',
+    name: 'Aunty Queen and MORIA',
     url: undefined,
     domain: 'health-tech',
     domainBadge: '🏥 Digital Health & WhatsApp',
     summary:
-      'Bilingual health information chatbots deployed for an NGO cervical cancer awareness campaign. n8n automation, WhatsApp Cloud API; handled 200+ patient queries in the pilot month.',
-    tags: ['n8n', 'WhatsApp Cloud API', 'Health-tech'],
+      'Two bilingual WhatsApp health assistants for Vision in Action Cameroon. Aunty Queen covers family planning and possible pregnancy (8,000+ users); MORIA covers menstrual health.',
+    tags: ['ManyChat', 'WhatsApp', 'Health-tech'],
   },
   {
     name: 'INKWAVE Platform',
