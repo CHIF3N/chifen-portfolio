@@ -14,10 +14,14 @@ In a **neonatal intensive care unit (NICU)** with a premature infant weighing `1
 
 Yet nearly every mobile medical calculator written in JavaScript or Swift naively computes drug infusions using standard 64-bit IEEE 754 double-precision floating-point numbers:
 
-```typescript
+```js run title="float-drift.js"
+const a = 0.1; //? 0.1 | 0.3 | 0.7 | 1.15
+const b = 0.2; //? 0.1 | 0.2 | 3
+
 // The infamous JavaScript IEEE 754 floating point drift:
-0.1 + 0.2 // => 0.30000000000000004
-0.3 - 0.2 // => 0.09999999999999998
+console.log('a + b =', a + b);
+console.log('a - b =', a - b);
+console.log('a × b =', a * b);
 ```
 
 When you compound weight-based calculations (`mg/kg/dose`), reconstitute powder vials into variable diluents (`mg/ml`), and convert to micro-drip flow rates (`60 gtts/ml`), floating-point drift creates unpredictable truncation errors.

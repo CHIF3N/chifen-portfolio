@@ -68,6 +68,9 @@ These come from fanaka.pro and govern every page on this site:
 - Blog code: markdown fences are highlighted at build time by Shiki with the paper themes in `src/lib/shiki-paper.mjs`,
   then `CodeIDE.astro` adds the editor chrome (tabs, line numbers, copy, save, wrap, fold, status bar). Name a tab with
   ```ts title="file.ts". Multi-file examples use `CodeWorkbench.astro`. Shared styles: `src/styles/code-ide.css`.
+- Runnable code: ```js run title="file.js" makes a block editable with a Run button and console (`src/lib/code-runner.ts`).
+  End a `const` line with `//? 'a' | 'b'` for buttons or `//? 1..30` for a slider. Plain JavaScript only, no imports. Code runs
+  in a worker inside a sandboxed iframe with no network or storage access and a 4 second limit; keep it that way.
 - MDX strips two leading spaces from multi-line code inside component props, so `code:` templates in posts carry
   two extra spaces per line. Keep that when adding new CodeWorkbench files.
 - Seasonal looks: `src/lib/season.js` picks a season from the visitor's date and `src/styles/seasons.css` swaps the palette

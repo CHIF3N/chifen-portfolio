@@ -8,7 +8,7 @@ year: 2025
 liveUrl: https://coastclear-web.web.app
 cover: ../../assets/covers/coastclear.png
 featured: true
-order: 5
+order: 7
 metrics: ['3 languages: English, French, Pidgin', '3 role-based dashboards']
 ---
 

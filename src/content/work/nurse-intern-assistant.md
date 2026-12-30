@@ -6,7 +6,7 @@ tags: ['health-tech', 'mobile']
 status: in-progress
 year: 2026
 featured: false
-order: 7
+order: 14
 metrics: ['Works fully offline', 'No backend, no account required']
 ---
 

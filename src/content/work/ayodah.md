@@ -7,7 +7,7 @@ status: shipped
 year: 2022
 cover: ../../assets/covers/ayodah.jpg
 featured: false
-order: 2
+order: 3
 metrics: ['400+ registered donors', '310 donations', '3 partner hospitals', '5+ NGO partners', 'Winner, Silicon Mountain Challenge 2023']
 ---
 

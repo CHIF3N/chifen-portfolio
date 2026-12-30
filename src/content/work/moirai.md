@@ -7,7 +7,7 @@ status: shipped
 year: 2026
 liveUrl: https://moiraihouse.com
 featured: false
-order: 6
+order: 11
 metrics: ['9 page types', 'Client-editable CMS', 'Runs at zero hosting cost']
 ---
 

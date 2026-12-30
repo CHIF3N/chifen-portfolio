@@ -6,7 +6,7 @@ tags: ['AI', 'health-tech', 'research']
 status: shipped
 year: 2026
 featured: true
-order: 4
+order: 6
 metrics: ['387 respondents', '92.4% response rate', 'Six professional cadres', 'First baseline for the hospital']
 researchSlug: ai-clinical-decision-making
 ---

@@ -7,6 +7,8 @@
  * this only adds the chrome, so the code reads fine without JavaScript.
  *
  * Name a block's tab with a title in the fence: ```ts title="dose.ts"
+ * Make a JavaScript block editable and runnable with: ```js run title="dose.js"
+ * (the runner lives in src/lib/code-runner.ts and only loads on posts that use it)
  */
 ---
 
@@ -87,7 +89,20 @@
     pre.tabIndex = 0;
     pre.setAttribute('aria-label', `${fileName}, ${lines.length} lines. Scroll with arrow keys.`);
 
-    if (lines.length > 24) frame.classList.add('is-foldable', 'is-folded');
+    /* Runnable blocks swap the static code for a live editor, so copy and save must read that instead. */
+    let current = () => raw;
+    const runnable = pre.dataset.run !== undefined;
+    if (runnable) {
+      import('../../lib/code-runner')
+        .then(({ mountRunner }) => {
+          current = mountRunner(frame, pre, raw, fileName);
+        })
+        .catch(() => {
+          /* The static, highlighted code is still there to read. */
+        });
+    }
+
+    if (!runnable && lines.length > 24) frame.classList.add('is-foldable', 'is-folded');
 
     const pos = frame.querySelector<HTMLElement>('[data-pos]')!;
     lines.forEach((line, i) => {
@@ -107,7 +122,7 @@
       if (act === 'copy') {
         const label = btn.querySelector('[data-label]');
         try {
-          await navigator.clipboard.writeText(raw);
+          await navigator.clipboard.writeText(current());
           btn.classList.add('is-ok');
           if (label) label.textContent = 'Copied';
         } catch {
@@ -118,7 +133,7 @@
           if (label) label.textContent = 'Copy';
         }, 1800);
       } else if (act === 'download') {
-        const url = URL.createObjectURL(new Blob([raw + '\n'], { type: 'text/plain;charset=utf-8' }));
+        const url = URL.createObjectURL(new Blob([current() + '\n'], { type: 'text/plain;charset=utf-8' }));
         const a = Object.assign(document.createElement('a'), { href: url, download: fileName.split('/').pop() });
         a.click();
         URL.revokeObjectURL(url);
