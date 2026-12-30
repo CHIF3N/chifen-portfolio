@@ -337,9 +337,9 @@ const renderedTreeHtml = renderTree(fileTree);
   </div>
 </div>
 
-<script type="application/json" id={`${uid}-data`} set:text={JSON.stringify(
+<script type="application/json" id={`${uid}-data`} set:html={JSON.stringify(
   files.map(f => ({ name: f.name, code: f.code }))
-)} />
+).replace(/</g, '\\u003c')} />
 
 <script>
 (function () {

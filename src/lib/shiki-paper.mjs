@@ -56,12 +56,17 @@ export const paperDark = {
   }),
 };
 
-/** Carries ```lang title="file.ts" through to the HTML as data-title. */
+/**
+ * Carries fence options through to the HTML:
+ * ```js title="file.js"      → data-title, the name on the editor tab
+ * ```js run title="file.js"  → data-run too, which makes the block editable and runnable
+ */
 export const titleTransformer = {
   name: 'paper-title',
   pre(node) {
     const raw = this.options.meta?.__raw ?? '';
     const m = raw.match(/title=["']([^"']+)["']/);
     if (m) node.properties['data-title'] = m[1];
+    if (/(^|\s)run(\s|$)/.test(raw.replace(m?.[0] ?? '', ''))) node.properties['data-run'] = '';
   },
 };

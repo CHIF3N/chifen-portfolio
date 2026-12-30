@@ -90,6 +90,21 @@
    "details": "Problem\n\nWaste on a beach is not only an environmental story, it is a public health one: standing water, cuts from buried glass, contaminated fishing grounds feeding people who have no alternative. A polluted site had nowhere organised to go, and cleanup crews and NGOs had no shared view of what was happening across an area rather than one beach at a time.\n\n Why it matters\n\nI grew up on this coast, so the gap was not abstract. A report that reaches the right crew and gets logged for the NGOs tracking the coastline is the difference between a one-off cleanup and a response an area can actually plan around.\n\n My role\n\nDeveloper, built for Ocean Hack 2025 alongside NatGeo and The Nature Conservancy. I built the platform end to end: the three role-based dashboards, the photo analysis pipeline, and the trilingual flow.\n\n Stack\n\nReact, with Firebase underneath for authentication, Firestore, an…"
   },
   {
+   "url": "/work/gods-glory-medical-centre",
+   "title": "God's Glory Medical Centre",
+   "summary": "A clinic website in Bamenda with a guided orthopedic consultation, so a patient can describe an injury and send X-rays before they travel.",
+   "role": "Developer, and a nurse at the centre",
+   "year": 2026,
+   "status": "in-progress",
+   "liveUrl": "https://gods-glory-medical-centre.vercel.app",
+   "metrics": [
+    "Six-step consultation, no account needed",
+    "Emergency signs caught by fixed rules, not by AI"
+   ],
+   "note": "The public site is online. The staff side is still being built.",
+   "details": "Problem\n\nPeople with old fractures, bone infections and wounds that keep returning may be a long journey from the clinic in Bamenda, and until now the only way to have a case looked at was to make that journey.\n\n Why it matters\n\nI nurse at this centre, on surgical and wound care. A few good questions and a picture of the X-ray let the team prepare before the patient arrives, or tell them to go somewhere closer right away.\n\n My role\n\nDeveloper. I also work there as a nurse.\n\n Stack\n\nNext.js, TypeScript, Tailwind, Supabase for the database and private file storage, and Zod to validate every answer. The intake assistant runs on Groq behind an interface that lets the provider be swapped.\n\n Challenges\n\nAn assistant that must not act like a doctor. It asks one question at a time and records the answers. It never names a condition, comments on treatment or reads an X-ray. Its instructions say s…"
+  },
+  {
    "url": "/work/inkwave",
    "title": "Inkwave",
    "summary": "A creative and digital services venture for impact-driven organisations. Words that work.",
@@ -99,6 +114,22 @@
    "liveUrl": "https://inkwave-cm.vercel.app/",
    "metrics": [],
    "details": "Problem\n\nNGOs and small businesses need a communications function, someone who can write, build, and maintain their public presence, without hiring a full-time person for it.\n\n Why it matters\n\nMost organisations in this position end up with a site nobody can update after the developer leaves, or content that never gets written because nobody owns it. A short, defined engagement fixes both without locking the client into a retainer they cannot justify.\n\n My role\n\nFounder. I scope, deliver, and hand off every engagement myself.\n\n Stack\n\nVaries by engagement. Web builds typically run on Next.js with a CMS such as Sanity, matching the approach used for Moirai. WhatsApp automation and content work use whatever tools fit the client's existing setup.\n\n Challenges\n\nGhostwriting is a specific discipline: matching a client's voice well enough that nobody notices it isn't theirs, across clients as …"
+  },
+  {
+   "url": "/work/kin",
+   "title": "Kin website",
+   "summary": "The public site for Kin, a menstrual cycle companion made in Buea. It explains consent by letting visitors try it.",
+   "role": "Website developer",
+   "year": 2026,
+   "status": "live",
+   "liveUrl": "https://kin-site-five.vercel.app",
+   "metrics": [
+    "Every page in English and French",
+    "No trackers",
+    "Works offline after one visit"
+   ],
+   "note": "I built the website. Kin itself was founded by Emmanuel A. Sam and is in early access.",
+   "details": "Problem\n\nKin lets a person track their cycle and, only if they choose, share a little of it with someone who cares about them. \"Only if they choose\" is the whole product, and it is hard to believe from a paragraph.\n\n Why it matters\n\nCycle data is about as private as data gets. A site asking for that trust has to earn it before the sign-up button.\n\n My role\n\nWebsite developer. The product and the story belong to its founder, Emmanuel A. Sam. My part was the public site.\n\n Stack\n\nAstro with static output, in English and French, with a small service worker for offline reading.\n\n Challenges\n\nShowing consent. Visitors pick a person, switch things on and off, and watch the exact WhatsApp message that person would receive. Nothing they do is stored or sent.\n\nShowing offline. A second demo turns the network off, lets you log an entry, then turns it back on so you can watch it sync.\n\nSaying what …"
   },
   {
    "url": "/work/lifedrop",
@@ -139,6 +170,23 @@
    "details": "Problem\n\nWhich of the vital signs a nurse already takes at every antenatal visit carry the most weight in separating a high-risk pregnancy from a low-risk one? In a setting where the measurement you can act on is the one you can already take, that is not a rhetorical question.\n\n Why it matters\n\nBlood pressure, blood sugar, pulse, temperature, age: no new equipment, no new budget line, no training gap. If a small number of routine signs carry most of the predictive weight, that is a finding a clinic can act on immediately rather than waiting on infrastructure it does not have.\n\n My role\n\nAnalyst and author. I ran the statistical analysis and wrote up the findings.\n\n Stack\n\nIBM SPSS Statistics for the descriptive and inferential analysis (ANOVA, chi-square, correlation), with Python and matplotlib for the supplementary visualisations.\n\n Challenges\n\nThis is a statistical analysis, not a pre…"
   },
   {
+   "url": "/work/medimate",
+   "title": "MediMate",
+   "summary": "An offline-first medicine companion for Buea. Ask in Pidgin, find a pharmacy with stock, check a pack, finish the course.",
+   "role": "Developer, Team Medimates",
+   "year": 2026,
+   "status": "live",
+   "liveUrl": "https://medimate-buea.vercel.app",
+   "metrics": [
+    "84 safety tests on the answer engine",
+    "Works offline",
+    "English, French and Pidgin",
+    "Smartphone and USSD"
+   ],
+   "note": "Prototype. Partner pharmacies, stock and the batch registry are demo data, and the medicine content has not been reviewed by a pharmacist yet.",
+   "details": "Problem\n\nSomeone has a sick child and half a strip of leftover amoxicillin. They want to know if it will help, where to buy the right thing tonight, and whether the box they are holding is genuine. Those are three questions with three different places to ask.\n\n Why it matters\n\nStopping a course because the fever went down, or taking an antibiotic for malaria, are ordinary decisions with bad endings. The advice that helps is short. It has to arrive in the language the person speaks, on the phone they have, whether or not there is data on it.\n\n My role\n\nDeveloper for Team Medimates. We built it for the She Innovates Hackathon 2026.\n\n Stack\n\nReact and Vite, Tailwind, Leaflet with OpenStreetMap, and a service worker for offline use. Barcodes are read with ZXing in WebAssembly and printed batch numbers with tesseract.js, both on the device. Vercel Functions handle USSD and Mobile Money.\n\n Cha…"
+  },
+  {
    "url": "/work/moirai",
    "title": "Moirai",
    "summary": "A full e-commerce and content site for a fashion house, handed over so the owner can run every part of it without touching code.",
@@ -154,6 +202,21 @@
    "details": "Problem\n\nThe House of Moirai sells bespoke fashion and runs a fashion school. They needed a shop, a place to explain bespoke commissions, a school enrolment page, and a journal. They also needed to run all of it themselves afterwards.\n\n Why it matters\n\nA site that only works while the developer is available is not finished. A small studio does not have a retainer budget for someone to swap a photo or fix a typo, so the site has to survive without me in the loop for the day to day.\n\n My role\n\nDeveloper, through Inkwave. I designed and built the site, wrote the content model, and wrote the handover documentation the owner uses to run it alone.\n\n Stack\n\nNext.js with Sanity as the CMS.\n\n Challenges\n\nNine page types had to share one coherent system: homepage, shop with category filters and grid or list views, collections, bespoke, fashion school, about, journal, individual posts, and contact.…"
   },
   {
+   "url": "/work/ngwa",
+   "title": "Ngwa",
+   "summary": "A goals and career assistant that lives in WhatsApp. It breaks a year goal into months, weeks and days, then checks in until the work is done.",
+   "role": "Founder and developer",
+   "year": 2026,
+   "status": "in-progress",
+   "metrics": [
+    "English, French and Cameroonian Pidgin",
+    "Goals, CV, reminders and check-ins in one chat",
+    "No app to install"
+   ],
+   "note": "In testing. Ngwa is not open to the public yet.",
+   "details": "Problem\n\nSetting a goal in January is easy. By March it is a note nobody opens. The tools that help with this (a planner, a to-do app, a coach) are separate subscriptions, mostly in English, and they all wait for you to come to them.\n\n Why it matters\n\nNgwa is for students, fresh graduates and young professionals in Cameroon first. They are already on WhatsApp all day. An assistant that sits in the same list as their friends, understands Pidgin, and sends the first message has a chance that another app icon does not.\n\n My role\n\nFounder and developer. I wrote the product brief, built it alone, and I am the first user.\n\n Stack\n\nTypeScript on Node with Fastify, PostgreSQL with pgvector, Prisma, and BullMQ on Redis for anything that has to happen at a set time. A small Python service makes the PDFs and images. Open-weight models on Groq do most of the thinking, with Gemini reading photos and …"
+  },
+  {
    "url": "/work/nurse-intern-assistant",
    "title": "Nurse Intern Assistant",
    "summary": "An offline-first clinical companion for nurse interns, built from the parts of the job I remember being hardest.",
@@ -165,6 +228,35 @@
     "No backend, no account required"
    ],
    "details": "Problem\n\nNurse interns need clinical reference information on the ward, on a phone, on a shift where nobody has time to answer their question. I was that intern. The gap is not knowledge in the abstract, it is knowledge at 3am, holding a drug you have not given before, when the person who could confirm the dose is in theatre.\n\n Why it matters\n\nA wrong or delayed dose decision at that moment is a patient safety issue, not an inconvenience. Interns need an answer they can trust immediately, not a search that depends on hospital wifi holding up.\n\n My role\n\nDeveloper. I am building it alone, drawing on what was hardest during my own internship.\n\n Stack\n\nFlutter, Android first.\n\n Challenges\n\nHospital wifi in this region is not something you build a clinical tool on top of. A drug reference that needs a connection is a drug reference that fails exactly when the ward is busiest and the network …"
+  },
+  {
+   "url": "/work/omega-school",
+   "title": "Omega Nursery and Primary School",
+   "summary": "A website for a 25-year-old school in Kumba, with admissions steps, book lists and a way for former pupils to give.",
+   "role": "Developer",
+   "year": 2026,
+   "status": "live",
+   "liveUrl": "https://omegaschool-kumba.org",
+   "metrics": [
+    "Admissions, book lists and term dates in one place",
+    "Giving explained in exact amounts"
+   ],
+   "details": "Problem\n\nParents choosing a school in Kumba want to know what to bring, what it takes to enrol and when term starts. They should not need to visit the school to find out.\n\n Why it matters\n\nOmega has taught children in Kumba since 2001. It has an alumni association, OMEPA, and former pupils in the diaspora who need a clear way to give from abroad.\n\n My role\n\nDeveloper. I built the site and organised the content with the school in mind as the owner afterwards.\n\n Stack\n\nWordPress with a block theme, so staff can edit pages and post news without a developer.\n\n Challenges\n\nTwo very different readers share this site: a parent on a phone with one question, and an alum abroad deciding whether to give. The home page answers the parent first. The donation page tells the alum exactly what an amount pays for, such as a full set of official textbooks for one Class 1 pupil.\n\n Screenshots\n\nThe cover sh…"
+  },
+  {
+   "url": "/work/tedxbuea",
+   "title": "TEDxBuea",
+   "summary": "The website for the TEDx event I organise in Buea, with multi-step applications and a dashboard the team uses to review them.",
+   "role": "Licensed organiser and developer",
+   "year": 2026,
+   "status": "live",
+   "liveUrl": "https://tedxbuea.com",
+   "metrics": [
+    "Theme: Who Writes the Script?",
+    "Speaker and volunteer applications in one dashboard",
+    "All site text in a single file"
+   ],
+   "details": "Problem\n\nA volunteer-run event needs tickets, speaker nominations, volunteer applications, partners and announcements, all handled by people who have day jobs.\n\n Why it matters\n\nThe theme is \"Who Writes the Script?\", about power, pressure and being young in Buea. The application form is where someone decides whether that invitation includes them.\n\n My role\n\nLicensed organiser, and the person who built the site. TEDxBuea is independently organised under licence from TED.\n\n Stack\n\nNext.js, TypeScript and Tailwind, with a Neon Postgres database for applications. Tickets are sold on Reckot, a Cameroonian ticketing platform.\n\n Challenges\n\nA spam trap that caught real people. Forms often hide a field that only bots fill in. Mine was called \"website\", and so was the question asking volunteers for a portfolio link. Anyone who shared one was silently treated as spam. Renaming the question fixed i…"
   },
   {
    "url": "/work/viac-chatbots",
@@ -180,6 +272,21 @@
     "9 core questions, the rest only when they apply"
    ],
    "details": "Problem\n\nMenstrual health and abortion information are two subjects people are least likely to walk into a clinic and ask about out loud.\n\n Why it matters\n\nIf the questions people are least likely to ask in person go unanswered, they either go to an unreliable source or go unanswered entirely. A channel people already use privately, WhatsApp, removes the barrier of asking a person face to face.\n\n My role\n\nHealth Tech Developer, Vision in Action Cameroon. I built both bots, and turned the NGO's paper hotline form into the short chat Aunty Queen uses.\n\n Stack\n\nManyChat over WhatsApp Business.\n\n Challenges\n\nA pattern kept repeating: people tried to get clinical advice out of it, diagnoses, interpretations of blood work, personal medical guidance. The bot had to correctly flag these as beyond its scope and redirect, rather than attempt an answer it had no business giving.\n\n Screenshots\n\nNot …"
+  },
+  {
+   "url": "/work/viac-reports",
+   "title": "VIAC Reports",
+   "summary": "A reporting platform that replaces an NGO's Excel workbook. Staff log sessions once, and the figures in every report come from those records.",
+   "role": "Health Tech Developer, Vision in Action Cameroon",
+   "year": 2026,
+   "status": "shipped",
+   "metrics": [
+    "PDF, Word and Excel from one set of records",
+    "Works on phones and laptops",
+    "No AI anywhere in it"
+   ],
+   "note": "An internal tool for Vision in Action Cameroon. No programme data appears on this page.",
+   "details": "Problem\n\nVision in Action Cameroon reported its field sessions from one large Excel workbook. Totals came from scattered formulas and pivot sheets, and each report was then assembled by hand on the letterhead.\n\n Why it matters\n\nReports are how an NGO accounts for its work. When the summary, the chart and the table each calculate a total their own way, sooner or later they disagree, and someone has to work out which one is right.\n\n My role\n\nHealth Tech Developer, Vision in Action Cameroon. I designed and built the platform.\n\n Stack\n\nNext.js and TypeScript, PostgreSQL with Prisma, Recharts and Leaflet for the dashboard, and separate Word and Excel writers.\n\n Challenges\n\nKeeping numbers and words apart. Numbers are computed from session records and nobody can type over them. Words, such as lessons learnt and recommendations, are written by staff and carried forward from the last period. The…"
   }
  ],
  "research": [
@@ -196,6 +303,11 @@
   }
  ],
  "posts": [
+  {
+   "url": "/blog/a-ussd-menu-is-one-function",
+   "title": "A USSD menu is one function",
+   "description": "Dial a code, get a menu, no internet needed. Underneath is a single function that takes text and returns text. There is a phone on this page you can dial."
+  },
   {
    "url": "/blog/bridging-fhir-clinical-records-over-whatsapp",
    "title": "Bridging FHIR HL7 Clinical Records Over Low-Bandwidth WhatsApp Webhooks",
@@ -240,6 +352,21 @@
    "url": "/blog/reverse-proxying-dockerized-apis-with-nginx-and-letsencrypt",
    "title": "Production Reverse Proxying with Nginx and Automated SSL in Docker",
    "description": "Configuring hardened Nginx reverse proxy headers, rate-limiting rules, and certbot auto-renewals for containerised microservices."
+  },
+  {
+   "url": "/blog/searching-for-medicines-nobody-can-spell",
+   "title": "Searching for medicines nobody can spell",
+   "description": "People type \"flagil\", \"parasitamol\" and \"ventoline\". Here is the search from MediMate that understands them, in code you can edit and run on this page."
+  },
+  {
+   "url": "/blog/teaching-a-bot-a-language-it-does-not-know",
+   "title": "Teaching a bot a language it does not know",
+   "description": "Ngwa can teach German. It cannot teach Mankon, and pretending would be worse than refusing. How it learns from real speakers instead, with the review system running live on this page."
+  },
+  {
+   "url": "/blog/the-file-says-it-is-a-pdf",
+   "title": "The file says it is a PDF",
+   "description": "A patient uploads an X-ray. The name says PDF and so does the browser. Both can be wrong. Try to fool the checker running on this page."
   },
   {
    "url": "/blog/what-240-people-taught-me-about-health-chatbots",

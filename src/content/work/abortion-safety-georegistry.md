@@ -6,7 +6,7 @@ tags: ['health-tech', 'data', 'web', 'research']
 status: concept
 year: 2026
 featured: false
-order: 9
+order: 16
 note: Demonstration data only. Every figure in this dashboard is randomly generated and no real patient information was used.
 metrics: ['Interactive map and charts', 'Local-first, no data leaves the machine']
 ---
